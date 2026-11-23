@@ -1,0 +1,347 @@
+{
+  "edicion": 17,
+  "fecha": "2026-11-23",
+  "semana": "17–23 nov 2026",
+  "items": [
+    {
+      "seccion": "SEÑAL DE LA SEMANA",
+      "titular": "Bing ya muestra anuncios dentro de sus respuestas con IA en todos los países menos China, Chile incluido",
+      "resumen": "Microsoft confirmó el 19 de noviembre en su blog de publicidad que los anuncios aparecen dentro de los AI Overviews de Bing, los resúmenes con IA que genera Copilot arriba de los resultados. Search Engine Roundtable los había visto por primera vez cerca del 30 de octubre, en una captura compartida por Khushal Bherwani. Según la cobertura, no hay que crear nada nuevo: los anuncios salen de las campañas que el anunciante ya tiene, incluidas Performance Max y AI Max, y el formato está disponible en todos los mercados excepto China. Llega justo antes del Black Friday. Para una agencia en Chile, significa que las campañas de Microsoft Advertising de los clientes ya pueden aparecer en esas respuestas sin configurar nada. Conviene revisar los informes de esta semana y comprobar si cambian los clics o el costo por clic de esas cuentas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/microsoft-ads-in-ai-overviews-on-bing-42578.html"
+        },
+        {
+          "nombre": "Search Engine Roundtable (primer avistamiento)",
+          "url": "https://seroundtable.com/bing-ads-copilot-ai-overviews-42416.html"
+        },
+        {
+          "nombre": "Optimixed",
+          "url": "https://www.optimixed.com/article/microsoft-confirms-ads-now-appear-in-bing-ai-overviews-693a9f"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/microsoft-cuts-ads-per-page-35-in-its-new-discover-feed/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "La API de Search Console ya separa las búsquedas de marca de las que no lo son",
+      "resumen": "El 16 de noviembre Google sumó a la API de Search Analytics tres funciones que ya estaban en el informe de rendimiento: un filtro que clasifica cada consulta como de marca o sin marca, los datos de búsquedas multimodales (Google Lens, Circle to Search y búsquedas con imagen) y filtros para pedir varios países o dispositivos en una sola consulta. Los datos de marca parten el 21 de febrero de 2026, solo para propiedades con volumen suficiente, y Google advierte que algunas consultas pueden quedar mal clasificadas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-search-analytics-api-addition-42544.html"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://searchenginejournal.com/google-branded-multimodal-search-console-api/597693"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/googles-search-console-api-now-splits-brand-traffic-back-to-february-21/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "La portada de Google en computador suma una barra lateral con tus búsquedas recientes en AI Mode",
+      "resumen": "Robby Stein, vicepresidente de producto de Google Search, anunció el 19 de noviembre el despliegue mundial de una barra lateral plegable en la portada de Google para escritorio. Sirve para retomar conversaciones recientes con AI Mode, empezar una nueva o conectar un Gemini Notebook, y se puede esconder para dejar solo la caja de búsqueda clásica.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-search-rolls-out-ai-mode-sidebar-42580.html"
+        },
+        {
+          "nombre": "Let's Data Science",
+          "url": "https://letsdatascience.com/news/google-adds-collapsible-ai-mode-chat-sidebar-to-homepage-f5c07f7f"
+        },
+        {
+          "nombre": "Optimixed",
+          "url": "https://www.optimixed.com/article/google-rolls-out-collapsible-sidebar-for-recent-ai-searches-801d94"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google prueba reservar hoteles sin salir del buscador con un botón «Continue on Google»",
+      "resumen": "Search Engine Roundtable informó el 19 de noviembre que, en algunas búsquedas de hoteles, aparece un botón «Continue on Google» que lleva al sistema de reservas de AI Mode para pagar con la cuenta de Google. En el ejemplo publicado, la tarifa de Expedia por esa vía era de US$170 y la del sitio del hotel, de US$158, y la opción más barata no se veía en el flujo. Es una prueba que Google no ha comentado.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-hotel-continue-on-google-42568.html"
+        },
+        {
+          "nombre": "Google Blog (lanzamiento de agosto)",
+          "url": "https://blog.google/products-and-platforms/products/search/book-travel-ai-mode/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "El FBI vincula más de US$28 millones en rescates de ransomware con sitios hackeados que se posicionan en Google",
+      "resumen": "Una alerta FLASH del FBI del 16 de noviembre describe Gootloader, una operación que hackea sitios WordPress, publica páginas trampa que aparecen junto a resultados legítimos y así infecta a quien las visita. A octubre contaba más de 1.000 sitios WordPress infectados y 216 dominios controlados por los atacantes. El FBI recomienda bloquear la ejecución de PHP en la carpeta de subidas, vigilar archivos modificados y revisar en Search Console si aparecen consultas que no tienen nada que ver con el negocio.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "FBI / IC3",
+          "url": "https://www.ic3.gov/CSA/2026/261116.pdf"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/fbi-says-seo-poisoning-led-to-28-million-in-ransomware-payments-42546.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/fbi-ties-seo-poisoning-on-hacked-wordpress-sites-to-28-million-in-ransoms/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Las campañas Demand Gen ya aceptan ajustes por temporada para promociones cortas",
+      "resumen": "En su resumen de novedades de Demand Gen del 18 de noviembre, Google anunció que los ajustes de estacionalidad de Smart Bidding, que avisan al sistema de que la tasa de conversión va a subir durante una promoción corta, ahora funcionan en Demand Gen con CPA objetivo o ROAS objetivo. También destaca los feeds de productos para mostrar el catálogo en YouTube y los enlaces de pago directo. Relevant Audience advierte que dos páginas de ayuda de Google no coinciden sobre esta función, así que conviene confirmar que aparece en la cuenta.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Google Blog",
+          "url": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/google-ads-en/google-ads-seasonality-adjustments-demand-gen/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google Ads Editor activa AI Max por defecto en las campañas de búsqueda nuevas",
+      "resumen": "La versión 2.14 de Google Ads Editor, publicada cerca del 12 de noviembre, crea las campañas de búsqueda nuevas con AI Max, la automatización de textos y la expansión de URL final ya encendidas. Las campañas existentes no cambian. Según Relevant Audience, no queda claro si el ajuste aplica a campañas importadas desde una planilla.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-ads-editor-2-14-turns-on-ai-max-by-default-for-new-search-campaigns/"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/google-ads-en/google-ads-editor-2-14-ai-max-default-search/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google explica Search Journey Awareness, una mejora de Smart Bidding para compras con muchos pasos",
+      "resumen": "Google publicó una página de ayuda sobre Search Journey Awareness, que describe como una mejora de Smart Bidding disponible por ahora solo en la red de búsqueda. Está pensada para anunciantes cuyos clientes pasan por varios puntos de contacto antes de comprar. Search Engine Roundtable lo reportó el 17 de noviembre.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-ads-search-journey-awareness-doc-42551.html"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Microsoft Advertising deja fijar hasta 40 reglas para los anuncios que escribe su IA",
+      "resumen": "Según PPC Land, Microsoft Advertising permite ahora que el anunciante defina hasta 40 indicaciones de estilo y contenido para los anuncios generados con IA. La misma actualización anuncia informes de páginas de destino por término de búsqueda, que empezaban a desplegarse a mediados de noviembre, y segmentación por dispositivo para las próximas semanas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/microsoft-lets-advertisers-set-up-to-40-guidelines-for-ai-written-ads/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Las fuentes citadas en los AI Overviews vuelven a verse completas en computador",
+      "resumen": "El 17 de noviembre Brodie Clark notó que Google dejó de difuminar el bloque de fuentes de los AI Overviews en escritorio: ahora se ven tres citas por defecto, sin tener que abrir la respuesta. Clark dice que es la primera vez en un tiempo que un cambio hace las citas más visibles, después de que el mes pasado Google las quitara del escritorio. No hay confirmación de Google y podría ser una prueba.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-ai-overviews-with-unfaded-citations-42563.html"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Google lanza Gemini 4 Neon, un modelo intermedio entre su versión más potente y la más rápida",
+      "resumen": "El 18 de noviembre Google presentó Gemini 4 Neon, que se ubica entre Gemini 4 Carbon y Gemini 4 Hydrogen. Llega a la app de Gemini para suscriptores Pro y Ultra, a la API y a AI Studio, y Google dice que cuesta 32% menos por tarea que Carbon. Ninguno de los anuncios dice que vaya a usarse en AI Mode, que desde el 12 de noviembre funciona con Hydrogen.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        },
+        {
+          "nombre": "9to5Google",
+          "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/"
+        },
+        {
+          "nombre": "Xataka",
+          "url": "https://xataka.com/robotica-e-ia/google-quiere-que-gemini-4-neon-sea-tu-modelo-para-casi-todo-rapido-que-carbon-barato-tarea"
+        },
+        {
+          "nombre": "WWWhat's New",
+          "url": "https://wwwhatsnew.com/2026/11/19/gemini-4-neon-google-modelo-coste-benchmarks"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "El recuadro «What people are saying» de Google, escrito por IA, ahora agrega emojis por su cuenta",
+      "resumen": "Search Engine Roundtable comprobó que el recuadro «What people are saying», que resume con IA lo que se comenta en foros y redes sobre una búsqueda, muestra emojis que no vienen de los sitios citados sino de las descripciones que escribe Google. El hallazgo partió de un usuario en Bluesky y Google no lo ha comentado.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-ai-generated-emojis-42569.html"
+        },
+        {
+          "nombre": "Optimixed",
+          "url": "https://www.optimixed.com/article/google-adds-emojis-to-ai-what-people-are-saying-search-boxes-952385"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Reddit convierte sus conversaciones sobre productos en fichas de reseñas hechas con IA",
+      "resumen": "Reddit anunció el 10 de noviembre Reddit Reviews, páginas que resumen con IA lo que sus usuarios opinan de un producto, con lo positivo, lo mixto y lo negativo, y enlaces a los comentarios originales. Se despliega en las próximas semanas para usuarios de Estados Unidos y algunos medios hablan de unos 10.000 productos. Reddit dice que las marcas no pueden pagar para aparecer y que llevará la función a otros países durante 2027.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/reddit-tests-ai-review-pages-for-10-000-products-built-from-user-threads/"
+        },
+        {
+          "nombre": "Adweek",
+          "url": "https://www.adweek.com/commerce/amid-holiday-commerce-push-reddit-tests-an-ai-powered-product-review-portal/"
+        },
+        {
+          "nombre": "WinBuzzer",
+          "url": "https://winbuzzer.com/2026/11/11/reddit-tests-product-review-pages-from-comments-xcxwbn/"
+        },
+        {
+          "nombre": "WWWhat's New",
+          "url": "https://wwwhatsnew.com/2026/11/12/reddit-reviews-resenas-productos-ia-conversaciones"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Pinterest suma a su asistente de IA una comparación de productos lado a lado",
+      "resumen": "Pinterest presentó el 13 de noviembre herramientas de compra con IA para las fiestas: una prueba de Pinterest Assistant a pantalla completa, donde se pueden hacer preguntas de seguimiento, y una función Compare que pone productos lado a lado con precio, disponibilidad y reseñas. Por ahora es para usuarios de Estados Unidos. Su CEO, Bill Ready, dijo que cerca de 80% de las búsquedas hechas en el asistente son comerciales.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "MediaPost",
+          "url": "https://www.mediapost.com/publications/article/419420/pinterest-ai-assistant-offers-product-conversation.html"
+        },
+        {
+          "nombre": "Chain Store Age",
+          "url": "https://chainstoreage.com/pinterest-unveils-ai-shopping-tools-holidays"
+        },
+        {
+          "nombre": "TechBriefly",
+          "url": "https://techbriefly.com/2026/11/13/pinterest-adds-ai-product-comparison-feature-for-holiday/"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Los Perfiles de Empresa de Google ya permiten agregar Facebook Messenger como canal de chat",
+      "resumen": "Desde el 16 de noviembre los Perfiles de Empresa de Google muestran la opción de sumar una cuenta de Facebook Messenger dentro de la función de chat. A fines de octubre Google había avisado por correo que empezaría a agregar automáticamente los enlaces m.me de Messenger a los perfiles.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-business-profiles-facebook-messenger-42549.html"
+        },
+        {
+          "nombre": "Search Engine Roundtable (octubre)",
+          "url": "https://seroundtable.com/google-facebook-messenger-mme-links-42377.html"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Un experimento prueba si las técnicas de GEO siguen funcionando en páginas web reales",
+      "resumen": "En «Do GEO Gains Survive the Live Web? Evaluating In-the-Wild Visibility Gains of Generative Engine Optimization via LIVE-GEO», un trabajo de Runze Kong, de la Universidad de Michigan, se publican como páginas web reales fichas de producto reescritas con cinco técnicas de GEO, para 80 marcas inventadas de 18 familias de productos. Un hallazgo llamativo: en ChatGPT, la misma técnica quedó primera 73,8% o 93,8% de las veces según el orden en que se le entregaron las URLs.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2611.01126 · Runze Kong",
+          "url": "https://arxiv.org/pdf/2611.01126"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "ChatGPT tiende a citar marcas y sitios que ya conoce, según un estudio de casi medio millón de citas",
+      "resumen": "Mahe Chen y Nick Koudas, de la Universidad de Toronto, publicaron «What Drives AI Citations? Content, Retrieval and Model Knowledge in Generative Engine Optimization (GEO)». Analizaron 158.099 respuestas y 468.037 citas, recogidas durante dos periodos de 90 días en dos mercados distintos. Concluyen que el contenido influye sobre todo en la etapa de búsqueda, cuando coincide en significado con lo que el motor consulta, y que ChatGPT escribe en sus búsquedas marcas que ya conoce, prefiere sitios que reconoce y puede reordenar productos solo por el nombre de la marca.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2610.15033 · Chen y Koudas",
+          "url": "https://arxiv.org/pdf/2610.15033"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Publicar en sitios abiertos puede colar un concepto inventado en los buscadores con IA en una semana",
+      "resumen": "Qi Liu, Geng Hong, Xinyang Zhang, Pei Chen, Yutong Li y Min Yang, de la Universidad Fudan, publicaron «From Public Posts to AI-Search Citations: Measuring the Fragility of AI Search». Revisaron 17.211 citas en 10 buscadores con IA y probaron publicar en 22 plataformas abiertas. Un paquete de GEO de US$14 logró que Doubao citara sus publicaciones en menos de una hora, y un concepto inventado fue citado en siete días.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2610.11932 · Liu, Hong, Zhang, Chen, Li y Yang",
+          "url": "https://arxiv.org/pdf/2610.11932"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/geo/ai-search-tools-cited-made-up-concept-fudan-study/"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "La core update de noviembre debería terminar esta semana.",
+      "resumen": "Google dio un plazo de hasta dos semanas desde el 10 de noviembre, así que el cierre se espera cerca del 24. Al 17 de noviembre los rastreadores seguían mostrando cambios bruscos de posiciones. Cuando Google confirme el cierre, espera una semana antes de comparar datos.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-november-2026-core-update-rolling-out-now-501348"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-november-2026-core-update-ranking-volatility-42543.html"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "El Black Friday de Chile estrena un agente de IA para buscar ofertas.",
+      "resumen": "La Cámara de Comercio de Santiago confirmó el evento del 27 al 30 de noviembre con más de 400 empresas, y el sitio oficial sumará un asistente con IA donde se describe lo que se busca para encontrar productos. Aún no se detallan sus funciones.",
+      "idioma": "ES",
+      "fuentes": [
+        {
+          "nombre": "Cámara de Comercio de Santiago",
+          "url": "https://www.ccs.cl/2026/10/21/black-friday-2026-se-realizara-del-27-al-30-de-noviembre-con-ofertas-online-y-presenciales/"
+        },
+        {
+          "nombre": "ANDA",
+          "url": "https://anda.cl/black-friday-2026-chile-fechas-ia-mapa-tiendas/"
+        }
+      ]
+    }
+  ]
+}
