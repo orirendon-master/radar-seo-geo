@@ -1,0 +1,323 @@
+{
+  "edicion": 18,
+  "fecha": "2026-11-30",
+  "semana": "24–30 nov 2026",
+  "items": [
+    {
+      "seccion": "SEÑAL DE LA SEMANA",
+      "titular": "Google avisa por primera vez con anticipación una core update: la de diciembre, que todavía no empieza",
+      "resumen": "El 24 de noviembre, una hora después de dar por terminada la actualización principal de noviembre, Google publicó en su panel de estado que habrá otra core update en diciembre, sin fecha de inicio. Es la primera vez que la anuncia antes de desplegarla, y Google confirmó a Search Engine Roundtable que aún no está activa.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-december-2026-core-update-42615.html"
+        },
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-preannounced-the-december-2026-core-update-but-it-is-not-live-or-active-yet-502947"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-publishes-its-search-ranking-principles-23-days-before-a-uk-deadline/"
+        },
+        {
+          "nombre": "Rankinter (ES)",
+          "url": "https://www.rankinter.com/es/noticias/core-update-diciembre-2026/"
+        },
+        {
+          "nombre": "Soy Carlos González (ES)",
+          "url": "https://soycarlosgonzalez.com/actualidad/google-preanuncia-core-update-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Terminó la core update de noviembre y los sitios de captación de clientes en finanzas, salud y derecho fueron los más golpeados",
+      "resumen": "Google confirmó que la actualización principal de noviembre terminó el 24 de noviembre, tras 14 días de despliegue desde el 10. En su análisis del Reino Unido, SISTRIX ve como mayores perdedores a los sitios que usan contenido informativo para captar clientes en finanzas, salud y derecho, y como ganadores sobre todo a sitios oficiales de marcas conocidas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-november-2026-core-update-done-42571.html"
+        },
+        {
+          "nombre": "SISTRIX",
+          "url": "https://www.sistrix.com/blog/november-2026-core-update-radar-visibility-analysis/"
+        },
+        {
+          "nombre": "Marketing4eCommerce Chile",
+          "url": "https://marketing4ecommerce.cl/google-lanza-la-november-2026-core-update/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google aclara que la mayoría de los errores 404 de Search Console no hay que arreglarlos",
+      "resumen": "El 27 de noviembre Google amplió su guía sobre errores de rastreo. Dice que los 404 que aparecen en Search Console son normales, no bajan el ranking del sitio y no gastan presupuesto de rastreo, y que un 410 hace que Google vuelva a pasar con menos frecuencia que un 404.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-404-and-sitemaps-docs-42634.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-says-most-404-errors-wont-hurt-a-sites-ranking/"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/seo/google-404-410-sitemap-docs-update/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "WordPress perdió casi 5 puntos de participación en la web en un año, según W3Techs",
+      "resumen": "El resumen semanal de Search Engine Journal del 28 de noviembre recoge que la cuota de WordPress entre los sitios web cayó cerca de 5 puntos en doce meses, según la encuesta de W3Techs. El mismo resumen comenta una publicación del CEO de Salesforce, Marc Benioff, que se despidió del SEO para promover un producto, mientras una guía de la propia Salesforce sigue llamando al SEO la base de la visibilidad.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Los anuncios de ChatGPT suman métricas de alcance y frecuencia y abren los agentes de empresa fuera de Estados Unidos",
+      "resumen": "En un correo a anunciantes del 25 de noviembre, OpenAI anunció nueve métricas nuevas basadas en cuántas personas ven los anuncios, entre ellas alcance y frecuencia. También permitió que comercios y servicios en línea de mercados fuera de Estados Unidos creen Business Agents, asistentes de la marca dentro de ChatGPT, y los anuncios de imagen única ahora muestran un enlace «Learn more» por defecto.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/chatgpt-ads-updates-42623.html"
+        },
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/chatgpt-ads-adds-audience-metrics-and-expands-business-agents-503051"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/chatgpt-ad-reports-add-9-metrics-built-on-how-many-people-see-the-ads/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Brasil exige a Google mostrar cuántas personas alcanzó cada anuncio, con multas de R$200.000 diarios",
+      "resumen": "Según PPC Land, el Ministerio de Justicia de Brasil anunció el 26 de noviembre una medida provisional que obliga a Google a mostrar en su Centro de Transparencia de Anuncios cuándo circuló cada anuncio, a cuántas personas llegó aproximadamente y a qué dirección web las envió. Google tiene diez días para entregar los datos y, si no cumple, arriesga una multa de R$200.000 por día.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-faces-r-200-000-a-day-unless-it-shows-brazil-how-far-its-ads-reach/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google amplía su guía del objetivo «reservar cita» y recuerda que no se puede usar en campañas de salud",
+      "resumen": "Google renombró y amplió su página de ayuda sobre el objetivo de conversión Book Appointment, que ahora cubre citas agendadas, reservas y contrataciones de servicios, con varias formas de medirlas. La página mantiene que las campañas de salud no pueden usar enlaces ni objetivos de reserva, aunque la opción aparezca en la cuenta, y no define qué cuenta como campaña de salud.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-ads-expands-guidance-on-book-appointment-conversion-goal-502960"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ads-book-appointment-conversion-goal-42599.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-ads-bans-healthcare-campaigns-from-its-appointment-booking-goal/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "AI Mode ya muestra al final de sus respuestas una sección de artículos para leer más a fondo",
+      "resumen": "Google empezó a desplegar Dive Deeper, anunciada el 15 de octubre: una sección al pie de las respuestas de AI Mode con enlaces azules destacados, miniaturas y una descripción de lo que ofrece cada artículo. TechBriefly advierte que quien se conforme con la respuesta de la IA quizás nunca llegue a verla.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-ai-mode-dive-deeper-is-now-live-502838"
+        },
+        {
+          "nombre": "Android Authority",
+          "url": "https://www.androidauthority.com/google-search-ai-mode-dive-deeper-rollout-3738609/"
+        },
+        {
+          "nombre": "TechBriefly",
+          "url": "https://techbriefly.com/2026/11/25/google-rolls-out-dive-deeper-links-in-ai-mode/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "El primer enlace dentro de los AI Overviews aparece cada vez más abajo en la respuesta",
+      "resumen": "David Konitzny, de Peec AI, midió dónde aparece el primer enlace dentro del texto de los AI Overviews. El 21 de septiembre, 76,8% de las respuestas lo tenía en su primer tercio, y el 20 de noviembre esa cifra había bajado a 51,8%, con caídas marcadas cerca del 9 y del 30 de octubre.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-pushing-links-in-ai-overviews-down-42600.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/"
+        },
+        {
+          "nombre": "Datafloq",
+          "url": "https://datafloq.com/google-finally-explains-how-ai-overviews-pick-their-links-but-not-where-it-puts-them/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Google documenta cómo excluir un sitio de AI Overviews y AI Mode desde Search Console, carpeta por carpeta",
+      "resumen": "Entre la documentación nueva del 24 de noviembre, Google explica que el control de IA generativa de Search Console decide si los enlaces y el contenido de un sitio aparecen en AI Overviews y AI Mode. Se configura por propiedad, y una propiedad hija, como una carpeta, puede tener un ajuste distinto al de su propiedad principal.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "SEO Rank",
+          "url": "https://seorank.com/search-engine/google-search-central-ranking-ai-guidance"
+        },
+        {
+          "nombre": "Evaoo",
+          "url": "https://evaoo.com/en/digital-marketing/google/google-search-ranking-hub-ai-training-controls"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Las respuestas con IA de Google citan cada vez más YouTube y Reddit, mientras ChatGPT los cita menos",
+      "resumen": "Un estudio de Semrush publicado el 23 de noviembre siguió 18 dominios de redes sociales y contenido de usuarios entre enero y agosto de 2026. Sus citas crecieron 52% en AI Overviews, AI Mode y Gemini, de 75,8 a 115,5 millones al mes, y cayeron 44% en ChatGPT.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Semrush",
+          "url": "https://www.semrush.com/blog/ai-citations-social-media-ugc/"
+        },
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-ai-cites-social-media-more-chatgpt-less-study-502787"
+        },
+        {
+          "nombre": "Dataconomy",
+          "url": "https://dataconomy.com/2026/11/25/google-ai-social-citations-rise-52-as-chatgpts-fall-44/"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Pinterest vende espacios en su buscador y en su feed a través de Microsoft Advertising",
+      "resumen": "Desde el 23 de noviembre las campañas elegibles de Microsoft Advertising pueden aparecer en el feed de inicio, los resultados de búsqueda y los Pines relacionados de Pinterest, primero en Norteamérica, Australia y Nueva Zelanda. Un modelo de pujas basado en las búsquedas de Pinterest decide dónde salen, sin herramientas nuevas para el anunciante.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/pinterest-sells-feed-and-search-ad-space-through-microsoft-advertising/"
+        },
+        {
+          "nombre": "MediaPost",
+          "url": "https://www.mediapost.com/publications/article/419623/pinterest-expands-search-advertising-through-micro.html"
+        },
+        {
+          "nombre": "Social Samosa",
+          "url": "https://www.socialsamosa.com/news-2/pinterest-partners-microsoft-advertising-expand-access-to-ad-inventory-12837331"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "YouTube aclara que no califica canales completos: un video de otro tema puede tener 10 visitas o 10 millones",
+      "resumen": "En un video de Creator Insider del 24 de noviembre, el enlace de YouTube con los creadores explicó que el algoritmo no lleva un puntaje por canal. Por eso, las visitas habituales de un canal no se trasladan a un video sobre un tema nuevo: cada video se evalúa según cómo responde su propia audiencia.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/off-topic-videos-can-draw-10-views-or-10-million-youtube-tells-creators/"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Casi ningún sitio se ha salido de los AI Overviews, aunque ahora pueden hacerlo sin castigo",
+      "resumen": "En «Free to Leave, Choosing to Stay: Websites and Google's AI Overviews Opt-Out», enviado a arXiv el 27 de noviembre, Meng Liu estudia las primeras once semanas de la opción que Google abrió a todos los sitios antes del 31 de agosto, tras una orden del regulador británico. Como la salida no es pública, la infiere de las citas: un sitio que se sale mantiene su posición en los resultados normales pero deja de ser citado.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2611.37645 · Meng Liu",
+          "url": "https://arxiv.org/abs/2611.37645"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Una red comercial de GEO explica hasta 20% de las páginas que citan algunos buscadores con IA",
+      "resumen": "Sean Tang, Peiran Wang, Ying Li, Esha Shivakumar, Tao Meng y Yuan Tian, de UCLA y Georgia Tech, publicaron «GEOHunter: Mapping a Generative Engine Optimization Network in the Wild». Rastrearon una operación que publica artículos promocionales en plataformas chinas de contenido de usuarios: 1.985 cuentas y 466.357 publicaciones.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2611.26564 · Tang, Wang, Li, Shivakumar, Meng y Tian",
+          "url": "https://arxiv.org/abs/2611.26564"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Un banco de pruebas mide cuánto sube un anuncio en un asistente de IA si se le agregan pistas de contexto",
+      "resumen": "«CHO-Bench: How Do Context Hints Affect Ad Rankings in LLM Advertising?», de Shi-Qi Zhang, Yang Fei y Xiao-Kui Xiao según ScholarBro, compara la posición de un anuncio con y sin pistas de contexto para la misma búsqueda, en más de 1,19 millones de evaluaciones sobre cinco conjuntos de datos. Las distintas estrategias logran mejoras parecidas en promedio, los sistemas que ordenan por similitud y los que usan un modelo de lenguaje premian información distinta, y agregar más pistas ayuda cada vez menos.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2611.11955",
+          "url": "https://arxiv.org/html/2611.11955v1"
+        },
+        {
+          "nombre": "ScholarBro",
+          "url": "https://scholarbro.com/p/476103-cho-bench-how-do-context-hints-affect-ad-rankings-in-llm-advertising"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "El Black Friday chileno cierra hoy y su balance llegará esta semana.",
+      "resumen": "La Cámara de Comercio de Santiago proyectó ventas por US$570 millones con 362 marcas, 1,8% más que en 2025, y estrenó un asistente con IA para buscar productos y ofertas. Será el primer dato de cuánto se usó la búsqueda con IA en un evento comercial chileno.",
+      "idioma": "ES",
+      "fuentes": [
+        {
+          "nombre": "Cámara de Comercio de Santiago",
+          "url": "https://www.ccs.cl/2026/11/23/ccs-proyecta-ventas-por-us570-millones-para-black-friday-2026-y-reunira-a-362-marcas-en-todo-chile/"
+        },
+        {
+          "nombre": "BioBioChile",
+          "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/23/black-friday-2026-proyectan-ventas-por-us570-millones-y-suma-ia-para-buscar-productos-y-ofertas.shtml"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Cambia la forma de aprobar accesos de usuarios en la API de Google Ads.",
+      "resumen": "Desde la semana del 7 de diciembre, cuando un cambio de acceso requiera aprobación de varias partes, la invitación no existirá hasta que se apruebe, y habrá un error nuevo para solicitudes que quedaron obsoletas. Las agencias con herramientas propias de gestión de cuentas deben actualizar su código.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Google Ads Developer Blog",
+          "url": "https://developers.google.com/ads/blog/posts/2026/11/upcoming-changes-to-multi-party"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-ads-api-sets-december-7-deadline-for-user-access-approval-changes/"
+        }
+      ]
+    }
+  ]
+}
