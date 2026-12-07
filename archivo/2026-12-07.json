@@ -1,0 +1,355 @@
+{
+  "edicion": 19,
+  "fecha": "2026-12-07",
+  "semana": "1–7 dic 2026",
+  "items": [
+    {
+      "seccion": "SEÑAL DE LA SEMANA",
+      "titular": "Search Console ya muestra cuántos clics le manda a cada sitio la IA de Google",
+      "resumen": "Desde el 1 de diciembre, el informe de IA generativa de Search Console suma clics y tasa de clics de AI Overviews y AI Mode, además de las impresiones que ya mostraba, para sitios de todo el mundo. Google también anunció grupos de consultas con una cuota de impresiones por tema, que se despliegan en las próximas semanas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Google Search Central Blog",
+          "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+        },
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-search-console-adds-ai-click-data-query-groups-impression-share-more-503204"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html"
+        },
+        {
+          "nombre": "Indie Hackers",
+          "url": "https://www.indiehackers.com/post/googles-new-ai-clicks-report-isn-t-in-the-search-console-api-we-checked-before-building-it-into-our-dashboard-vfHe0c8CcpslMY7n3Cmi"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google junta en una sola guía sus consejos para aparecer en la búsqueda con IA y repite que no hace falta un llms.txt",
+      "resumen": "El 2 de diciembre Google eliminó su antigua página sobre funciones de IA y la redirigió a una guía única para optimizar un sitio para la IA generativa de Search. La guía insiste en que eso sigue siendo SEO y que no se necesitan llms.txt, marcado especial ni versiones en Markdown.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Google Search Central",
+          "url": "https://developers.google.com/search/updates"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-drops-its-18-month-old-ai-search-help-page-as-mostly-outdated/"
+        },
+        {
+          "nombre": "Rudra Kasturi",
+          "url": "https://blog.rudrakasturi.com/google-consolidates-ai-search-documentation/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "WordPress 7.2 crea en todos los sitios una dirección /random/ que lleva a un artículo al azar",
+      "resumen": "La versión 7.2 de WordPress, prevista para el 8 de diciembre, agrega por defecto una dirección /random/ que redirige a un artículo publicado elegido al azar. No trae un interruptor en la configuración, y para apagarla hay que usar un filtro en el código o un plugin.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Make WordPress Core",
+          "url": "https://make.wordpress.org/core/2026/11/05/your-content-is-going-to-get-more-random/"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/seo/wordpress-7-2-random-redirect-default/"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://searchenginejournal.com/wordpress-7-2-seo-ai-changes/597616"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Si buscas el nombre de un sitio en AI Mode, Google ahora muestra primero una ficha de ese sitio con sus enlaces internos",
+      "resumen": "Search Engine Roundtable informó el 4 de diciembre que AI Mode muestra, para búsquedas de navegación, una tarjeta del sitio con el aspecto del primer resultado web y sus enlaces a secciones internas. Rajan Patel, de Google, confirmó el despliegue en X.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-ai-mode-navigational-site-feature-42688.html"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google dejará de mostrar anuncios de Shopping en Italia desde el 16 de diciembre, por una orden judicial en trámite",
+      "resumen": "Google avisó a los anunciantes que, a más tardar la mañana del 16 de diciembre, retirará de forma temporal en Italia los anuncios de Shopping, de comparación de precios y de inventario local. Lo hace en respuesta a una solicitud de medida cautelar, sin decir quién la pidió ni cuánto durará.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-shopping-ads-italy-removal-42672.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-to-halt-shopping-ads-in-italy-nine-days-before-christmas/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google Ads agrega a la página de destino un botón propio para llamar o escribir por WhatsApp, activado por defecto",
+      "resumen": "Las «featured actions» son un banner que Google pone arriba de la página de destino cuando alguien llega desde un anuncio de búsqueda en la app de Google, con una sola acción como llamar o escribir por WhatsApp. Viene activado por defecto en las campañas elegibles.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-ads-featured-actions-42655.html"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/google-ads-en/google-ads-featured-actions-beta/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Las palabras clave de concordancia exacta y de frase ya pueden mostrar anuncios en AI Overviews y AI Mode",
+      "resumen": "Google actualizó su página de ayuda para decir que las palabras clave exactas y de frase pueden activar anuncios en AI Overviews y AI Mode cuando la búsqueda tiene intención comercial directa. Antes solo la concordancia amplia podía aparecer dentro de AI Overviews.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-ads-exact-phrase-match-ai-42680.html"
+        },
+        {
+          "nombre": "Ayuda de Google Ads",
+          "url": "https://support.google.com/google-ads/answer/18826097?hl=en"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Las campañas Performance Max nuevas toman imágenes de la página de destino por defecto desde el 4 de diciembre",
+      "resumen": "Según el blog de desarrolladores de Google Ads, desde el 4 de diciembre la extracción de imágenes de la página de destino queda activada por defecto en toda campaña Performance Max nueva. Las campañas existentes mantienen su configuración.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Google Ads Developer Blog",
+          "url": "https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-turns-on-pmax-image-extraction-by-default-from-december-4/"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://searchenginejournal.com/google-pmax-image-extraction-default/599475/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "El Black Friday chileno vendió 7,8% menos que en 2025, pero el comercio en línea ya es 59% del total",
+      "resumen": "El balance preliminar de la Cámara de Comercio de Santiago registra ventas por US$501 millones, 7,8% menos que en 2025 y bajo los US$570 millones proyectados. Las ventas en línea sumaron US$298 millones, 59% del total.",
+      "idioma": "ES",
+      "fuentes": [
+        {
+          "nombre": "BioBioChile",
+          "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/03/back-friday-2026-cierra-con-ventas-por-us-501-millones-y-registra-caida-del-78-frente-a-2025.shtml"
+        },
+        {
+          "nombre": "Radio Agricultura",
+          "url": "https://www.radioagricultura.cl/noticias/nacional/black-friday-2026-cerro-con-ventas-por-us501-millones-crecieron-las-compras-online-y-cayeron-las-presenciales_20261203/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Gemini 4 Live ya responde por voz en Search Live, en menos de medio segundo",
+      "resumen": "Google presentó el 2 de diciembre Gemini 4 Live, su modelo para conversaciones de voz, y dijo que ya se está desplegando en Search Live. Según PPC Land, empieza a hablar en 0,39 segundos.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-search-live-gemini-4-42668.html"
+        },
+        {
+          "nombre": "Android Authority",
+          "url": "https://androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/googles-gemini-4-live-cuts-spoken-reply-delay-to-0-39-seconds/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Un documento interno anticipa que Google Search se convertirá en un agente personal desde 2027 (unconfirmed)",
+      "resumen": "Business Insider revisó una hoja de ruta interna de Google que describe un «agente de conocimiento personal» que une buscador, chatbot y asistente. Cubre 2027 en adelante, sin fecha de lanzamiento, y Google no quiso comentar.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-search-personal-knowledge-agent-42644.html"
+        },
+        {
+          "nombre": "Android Authority",
+          "url": "https://androidauthority.com/google-search-personal-knowledge-agent-3741411"
+        },
+        {
+          "nombre": "TechRepublic",
+          "url": "https://www.techrepublic.com/article/news-google-search-ai-agent-connected-apps/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "OpenAI dice que los anuncios de ChatGPT ya facturan a un ritmo de US$3.000 millones al año",
+      "resumen": "La directora financiera de OpenAI dijo a inicios de diciembre que el negocio de anuncios de ChatGPT llegó a una tasa anualizada de US$3.000 millones. Críticos señalan que la cifra proyecta las ventas de un solo día festivo de compras.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "CryptoBriefing",
+          "url": "https://cryptobriefing.com/openai-ads-run-rate-cyber-monday-criticism/"
+        },
+        {
+          "nombre": "Sulat AI & Tech News",
+          "url": "https://news.sulat.com/2026/12/06/chatgpt-ads-explained/"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Instagram deja de recomendar contenido realista hecho con IA que no esté etiquetado",
+      "resumen": "Meta anunció el 2 de diciembre que el contenido realista hecho con IA sin etiqueta no podrá aparecer en recomendaciones a nuevas audiencias en Instagram. Los perfiles que lo repitan pierden la elegibilidad para ser recomendados.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+        },
+        {
+          "nombre": "Digital Trends",
+          "url": "https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "YouTube lanza YouTube Insights para ver tendencias, conversaciones de creadores y la presencia de una marca",
+      "resumen": "Google presentó el 3 de diciembre YouTube Insights, la evolución de Insights Finder, que usa IA para detectar tendencias y conversaciones de creadores. Se despliega para anunciantes y agencias elegibles.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Google Blog",
+          "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/"
+        },
+        {
+          "nombre": "eMarketer",
+          "url": "https://www.emarketer.com/content/youtube-new-marketing-insights-hub-gives-brands-more-relevant-opportunities-act-on"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Las cuentas de YouTube, Instagram, TikTok y X en Search Console ya muestran sus clics desde la IA de Google",
+      "resumen": "Google extendió el informe de IA generativa a las propiedades de plataforma de Search Console, que permiten verificar cuentas de YouTube, Instagram, TikTok y X. Esas cuentas ahora ven clics, impresiones y tasa de clics desde AI Overviews y AI Mode.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-search-console-adds-ai-click-data-query-groups-impression-share-more-503204"
+        },
+        {
+          "nombre": "The Next Web",
+          "url": "https://thenextweb.com/news/google-search-console-ai-clicks-favorites"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Las IA con búsqueda web casi nunca buscan lo que el usuario escribió tal cual",
+      "resumen": "Kizzy Terra y Diogo Cortiz proponen un método para auditar desde fuera las búsquedas que hacen los modelos de lenguaje con acceso web. Solo 9% de las consultas derivadas coincidía con la pregunta original, y ninguna en el sistema de OpenAI.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.03698 · Terra y Cortiz",
+          "url": "https://arxiv.org/abs/2612.03698"
+        },
+        {
+          "nombre": "OpenTrain",
+          "url": "https://www.opentrain.ai/papers/an-approach-to-the-external-auditing-of-query-fan-out-derived-queries-sources-an--arxiv-2612.03698/"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Dos herramientas de analítica SEO pueden diferir hasta 27 veces al estimar el tráfico de la misma página",
+      "resumen": "Venkata Pagadala compara plataformas comerciales de analítica sobre las mismas páginas y encuentra que sus estimaciones de visitas mensuales difieren entre 7,5 y 27,1 veces. Propone medir tráfico y fuentes citadas por separado en cada herramienta.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2611.19655 · Venkata Pagadala",
+          "url": "https://arxiv.org/pdf/2611.19655"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Google recupera menos de 10% de las páginas que cita ChatGPT",
+      "resumen": "Yunxuan Jiang, Shiqi Zhang, Anqi Xing, Xiangyu Chang y Xiaokui Xiao enviaron las mismas preguntas unas 4.200 veces a cuatro versiones de ChatGPT. Los resultados de Google solo recuperaron menos de 10% de las direcciones citadas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2610.15382 · Jiang, Zhang, Xing, Chang y Xiao",
+          "url": "https://alphaxiv.org/abs/2610.15382v1"
+        },
+        {
+          "nombre": "Blog de los autores (NUS)",
+          "url": "https://www.comp.nus.edu.sg/~s-zhang/blog/chatgpt-citations.html"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "La core update de diciembre sigue sin fecha.",
+      "resumen": "Google la anunció el 24 de noviembre y repitió que no está activa. En Search Engine Roundtable se comenta que la regla de ranking justo del regulador británico, que exige avisar cambios importantes, rige desde el 17 de diciembre, por lo que podría empezar cerca del 15. Es especulación (unconfirmed).",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html"
+        },
+        {
+          "nombre": "Refiner",
+          "url": "https://refineragency.com/insights/google-december-2026-core-update"
+        },
+        {
+          "nombre": "Soy Carlos González (ES)",
+          "url": "https://soycarlosgonzalez.com/actualidad/google-preanuncia-core-update-diciembre-2026/"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Los anunciantes de ChatGPT conectarán apps de terceros por defecto.",
+      "resumen": "Desde el 9 de diciembre, las apps de socios aprobados podrán conectarse a las cuentas de ChatGPT Ads salvo que el anunciante se haya excluido antes del 8. Las agencias deben revisar qué herramientas externas quedan con acceso a los datos de cada cliente.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/chatgpt-ads-to-enable-third-party-partner-app-access-by-default-503031"
+        }
+      ]
+    }
+  ]
+}

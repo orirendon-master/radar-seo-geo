@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Engine Marketing / Weekly Radar — Semana del 7 dic 2026</title>
+<meta name="description" content="Lo más relevante de la semana en SEO, GEO, paid y social search, en español y con fuentes verificadas. Nueva edición cada lunes — guárdalo en tus favoritos.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="canonical" href="https://semradarnews.netlify.app/">
+<meta name="theme-color" content="#E3D4F7">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Search Engine Marketing / Weekly Radar">
+<meta property="og:title" content="Search Engine Marketing / Weekly Radar">
+<meta property="og:description" content="Lo más relevante de la semana en SEO, GEO, paid y social search. Nueva edición cada lunes — guárdalo en tus favoritos.">
+<meta property="og:url" content="https://semradarnews.netlify.app/">
+<meta property="og:image" content="https://semradarnews.netlify.app/og-radar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Radar animado del Search Engine Marketing Weekly Radar sobre fondo pastel">
+<meta property="og:locale" content="es_CL">
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Search Engine Marketing / Weekly Radar">
+<meta name="twitter:description" content="Lo más relevante de la semana en SEO, GEO, paid y social search. Nueva edición cada lunes — guárdalo en tus favoritos.">
+<meta name="twitter:image" content="https://semradarnews.netlify.app/og-radar.png">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap');
+
+  :root{
+    /* texto: solo grises/negros */
+    --ink:#26262E;
+    --ink-soft:#3A3A44;
+    --muted:#74747F;
+    /* superficies */
+    --page:#FBF7FD;
+    --card:#FFFFFF;
+    --hair:#EEE6F3;
+    /* pastel girly (acentos, nunca texto) */
+    --blue:#B9D2F6;      /* azul pastel */
+    --blue-deep:#8FB2EC;
+    --pink:#F6C8DE;      /* rosa pastel */
+    --pink-deep:#EC9CC2;
+    --lilac:#D2C1F3;     /* moradito pastel */
+    --lilac-deep:#AC8DE6;
+    --mint:#BFE6DE;      /* aqua pastel */
+    --mint-deep:#7FC4B8;
+    --peri:#C6C9F2;      /* periwinkle pastel */
+    --peri-deep:#9096E0;
+    --sweep:#C9A9EE;
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--page);
+    color:var(--ink);
+    font-family:'Montserrat',system-ui,sans-serif;
+    font-size:16.5px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px 60px;}
+
+  /* ---------- MASTHEAD ---------- */
+  .masthead{
+    margin:0 -20px 0;
+    padding:30px 30px 26px;
+    background:linear-gradient(115deg,#CFE0FB 0%,#E3D4F7 48%,#F9D6E9 100%);
+    border-bottom:none;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    border-radius:0 0 4px 4px;
+  }
+  .mast-title{
+    font-weight:800;
+    font-size:26px;
+    line-height:1.03;
+    letter-spacing:-0.02em;
+    margin:0;
+    color:var(--ink);
+  }
+  .mast-title .slash{color:var(--lilac-deep);}
+  .mast-sub{
+    font-weight:600;
+    font-size:11px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-top:10px;
+  }
+  .mast-sub b{font-weight:800;}
+
+  .radar{width:88px;height:88px;flex:0 0 88px;}
+  .sweep-g{animation:spin 4.5s linear infinite;transform-origin:50px 50px;}
+  .blip{animation:ping 4.5s ease-in-out infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  @keyframes ping{0%{opacity:.2;}45%{opacity:1;}100%{opacity:.2;}}
+  .blip.b2{animation-delay:1.5s;}
+  .blip.b3{animation-delay:3s;}
+
+  /* ---------- SHARE ---------- */
+  .share-chip{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:4px 12px;border-radius:20px;
+    color:var(--ink);text-decoration:none;font-weight:700;font-size:11px;
+    background:var(--lilac);border:none;cursor:pointer;font-family:inherit;
+  }
+  .share-chip svg{width:12px;height:12px;flex:0 0 12px;}
+  .share-chip:hover{filter:brightness(0.96);}
+  .mast-share{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+
+  /* ---------- TELEMETRY ---------- */
+  .telemetry{
+    margin:0 -20px 30px;
+    padding:11px 30px;
+    background:#F1E9F8;
+    color:var(--ink-soft);
+    font-weight:600;
+    font-size:11px;
+    letter-spacing:0.05em;
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px 22px;
+  }
+  .telemetry b{color:var(--ink);font-weight:800;}
+  .telemetry .dot{color:var(--lilac-deep);}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:var(--card);
+    border:1px solid var(--hair);
+    border-left:5px solid var(--lilac-deep);
+    border-radius:8px;
+    padding:22px 24px;
+    margin-bottom:26px;
+  }
+  .eyebrow{
+    font-weight:700;
+    font-size:10.5px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin:0 0 9px;
+  }
+  .hero h2{
+    font-weight:700;
+    font-size:21px;
+    line-height:1.25;
+    letter-spacing:-0.01em;
+    margin:0 0 8px;
+    color:var(--ink);
+  }
+  .hero p{margin:0;color:var(--ink-soft);font-size:15px;}
+  .hero-stat{
+    margin-top:20px;
+    padding-top:16px;
+    border-top:1px solid var(--hair);
+  }
+  .statband{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-top:14px;
+    padding:12px 16px;
+    border-radius:10px;
+    background:linear-gradient(120deg,#EFE4FB,#FBE1EE);
+  }
+  .hero-stat .statband{margin-top:10px;}
+  .statband .num{
+    font-weight:800;
+    font-size:30px;
+    line-height:1;
+    color:var(--ink);
+    letter-spacing:-0.02em;
+    flex:0 0 auto;
+  }
+  .statband .cap{
+    font-weight:600;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    line-height:1.45;
+  }
+
+  /* ---------- CATEGORY TABS ---------- */
+  .cat-tabs{
+    position:sticky;
+    top:0;
+    z-index:50;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin:0 -20px 18px;
+    padding:10px 20px;
+    background:rgba(251,247,253,0.92);
+    -webkit-backdrop-filter:blur(6px);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--hair);
+  }
+  .cat-tab{
+    padding:8px 16px;
+    border-radius:20px;
+    border:2px solid transparent;
+    font-family:inherit;
+    font-weight:700;
+    font-size:12.5px;
+    letter-spacing:0.02em;
+    color:var(--ink);
+    cursor:pointer;
+    opacity:.8;
+    transition:opacity .15s ease, transform .15s ease, box-shadow .15s ease;
+  }
+  .cat-tab:hover{opacity:1;}
+  .cat-tab:focus-visible{outline:2px solid var(--ink);outline-offset:2px;opacity:1;}
+  .cat-tab.tab-organic{background:var(--blue);}
+  .cat-tab.tab-paid{background:var(--pink);}
+  .cat-tab.tab-geo{background:var(--lilac);}
+  .cat-tab.tab-social{background:var(--mint);}
+  .cat-tab.tab-science{background:var(--peri);}
+  .cat-tab.active{opacity:1;font-weight:800;transform:translateY(-1px);}
+  .cat-tab.tab-organic.active{border-color:var(--blue-deep);box-shadow:0 2px 6px rgba(143,178,236,0.45);}
+  .cat-tab.tab-paid.active{border-color:var(--pink-deep);box-shadow:0 2px 6px rgba(236,156,194,0.45);}
+  .cat-tab.tab-geo.active{border-color:var(--lilac-deep);box-shadow:0 2px 6px rgba(172,141,230,0.45);}
+  .cat-tab.tab-social.active{border-color:var(--mint-deep);box-shadow:0 2px 6px rgba(127,196,184,0.45);}
+  .cat-tab.tab-science.active{border-color:var(--peri-deep);box-shadow:0 2px 6px rgba(144,150,224,0.45);}
+
+  /* ---------- SECTIONS ---------- */
+  .section{margin-bottom:34px;}
+  .sec-head{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding-bottom:9px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--hair);
+  }
+  .sec-head .tag{
+    font-weight:800;
+    font-size:13px;
+    letter-spacing:0.03em;
+    color:var(--ink);
+    padding:4px 12px;
+    border-radius:20px;
+  }
+  .sec-head .lead{
+    font-weight:600;
+    font-size:11px;
+    letter-spacing:0.06em;
+    color:var(--muted);
+    text-transform:uppercase;
+  }
+  .sec-head .count{margin-left:auto;font-weight:700;font-size:11px;color:var(--muted);}
+  .s-organic .tag{background:var(--blue);}
+  .s-paid .tag{background:var(--pink);}
+  .s-geo .tag{background:var(--lilac);}
+  .s-social .tag{background:var(--mint);}
+  .s-science .tag{background:var(--peri);}
+  .s-events .tag{background:linear-gradient(120deg,var(--blue),var(--pink));}
+  .s-organic .sec-head{border-color:var(--blue-deep);}
+  .s-paid .sec-head{border-color:var(--pink-deep);}
+  .s-geo .sec-head{border-color:var(--lilac-deep);}
+  .s-social .sec-head{border-color:var(--mint-deep);}
+  .s-science .sec-head{border-color:var(--peri-deep);}
+  .s-events .sec-head{border-color:var(--lilac-deep);}
+
+  .item{padding:15px 0 16px;border-bottom:1px solid var(--hair);}
+  .item:last-child{border-bottom:none;}
+  .item h3{
+    font-weight:700;
+    font-size:17.5px;
+    line-height:1.28;
+    margin:0 0 5px;
+    letter-spacing:-0.005em;
+    color:var(--ink);
+  }
+  .item p{margin:0 0 8px;font-size:15px;color:var(--ink-soft);}
+  .why{
+    font-size:13.5px;
+    color:var(--muted);
+    font-style:italic;
+    margin:0 0 9px;
+  }
+  .why::before{content:"\2192  ";font-style:normal;color:var(--ink);font-weight:800;}
+  .meta{
+    display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+    font-weight:600;font-size:11px;color:var(--muted);
+  }
+  .chip{padding:1px 8px;border-radius:20px;letter-spacing:0.04em;color:var(--ink);}
+  .chip.en{background:var(--blue);}
+  .chip.es{background:var(--pink);}
+  .meta a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--muted);}
+  .meta a:hover{color:var(--ink);border-color:var(--ink);}
+  .src{font-weight:600;font-size:11px;color:var(--muted);margin:8px 0 0;letter-spacing:0.02em;line-height:1.5;}
+  .src a{color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--muted);}
+  .src a:hover{color:var(--ink);border-color:var(--ink);}
+  .src b{color:var(--ink);font-weight:700;}
+  .rb-src{display:block;font-weight:600;font-size:10.5px;color:var(--ink-soft);margin-top:5px;letter-spacing:0.02em;}
+  .rb-src a{color:var(--ink-soft);text-decoration:none;border-bottom:1px dotted var(--ink-soft);}
+  .rb-src a:hover{color:var(--ink);border-color:var(--ink);}
+
+  /* ---------- EVENTS ---------- */
+  .ev{
+    display:grid;
+    grid-template-columns:96px 1fr auto;
+    gap:14px;
+    align-items:baseline;
+    padding:13px 0;
+    border-bottom:1px solid var(--hair);
+  }
+  .ev:last-child{border-bottom:none;}
+  .ev .when{font-weight:800;font-size:12.5px;color:var(--ink);letter-spacing:0.01em;line-height:1.3;}
+  .ev .when span{display:block;font-weight:600;font-size:10.5px;color:var(--muted);}
+  .ev .what h4{margin:0 0 2px;font-weight:700;font-size:15.5px;color:var(--ink);line-height:1.25;}
+  .ev .what h4 a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted);}
+  .ev .what h4 a:hover{border-color:var(--ink);}
+  .ev .what p{margin:0;font-size:13px;color:var(--ink-soft);}
+  .ev .where{font-weight:600;font-size:11px;color:var(--ink);text-align:right;white-space:nowrap;}
+  .ev .where span{display:block;font-size:10px;color:var(--muted);font-weight:600;margin-top:2px;padding:1px 8px;border-radius:20px;background:var(--lilac);}
+  .ev .where span.latam{background:var(--pink);}
+  .ev .where span.eu{background:var(--blue);}
+
+  /* ---------- WATCHLIST ---------- */
+  .radarbox{
+    margin:0 -20px;
+    padding:24px 28px 26px;
+    border-radius:12px;
+    background:linear-gradient(160deg,#E9DFFa,#F7DEEC);
+    color:var(--ink);
+  }
+  .radarbox h2{font-weight:800;font-size:16px;letter-spacing:0.01em;margin:0 0 3px;color:var(--ink);}
+  .radarbox .rb-sub{font-weight:600;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 15px;}
+  .rb-item{display:flex;gap:14px;padding:10px 0;border-top:1px solid rgba(38,38,46,0.12);}
+  .rb-item .date{font-weight:800;font-size:11px;color:var(--lilac-deep);flex:0 0 80px;padding-top:2px;letter-spacing:0.02em;}
+  .rb-item .txt{font-size:14px;line-height:1.45;color:var(--ink-soft);}
+  .rb-item .txt b{color:var(--ink);font-weight:700;}
+
+  /* ---------- FOOTER ---------- */
+  .foot{
+    margin-top:26px;padding-top:16px;border-top:1px solid var(--hair);
+    font-weight:600;font-size:11px;color:var(--muted);letter-spacing:0.02em;line-height:1.75;
+  }
+  .foot b{color:var(--ink);font-weight:800;}
+  .foot-links{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;}
+  .foot-links a{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:4px 12px;border-radius:20px;
+    color:var(--ink);text-decoration:none;font-weight:700;font-size:11px;
+  }
+  .foot-links a.li{background:var(--blue);}
+  .foot-links a.arch{background:var(--lilac);}
+  .foot-links a:hover{filter:brightness(0.96);}
+  .foot-links svg{width:12px;height:12px;flex:0 0 12px;}
+
+  @media (max-width:620px){
+    .masthead{gap:14px;padding:24px 20px 22px;}
+    .radar{width:64px;height:64px;flex:0 0 64px;}
+    .mast-title{font-size:20px;}
+    .hero{grid-template-columns:1fr;}
+    .ev{grid-template-columns:1fr;gap:4px;}
+    .ev .where{text-align:left;}
+    .cat-tabs{
+      flex-wrap:nowrap;
+      overflow-x:auto;
+      gap:6px;
+      padding:8px 20px 10px;
+      -webkit-overflow-scrolling:touch;
+      scrollbar-width:none;
+    }
+    .cat-tabs::-webkit-scrollbar{display:none;}
+    .cat-tab{
+      flex:0 0 auto;
+      white-space:nowrap;
+      padding:7px 12px;
+      font-size:11.5px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div>
+      <h1 class="mast-title">Search Engine Marketing <span class="slash">/</span> Weekly Radar</h1>
+      <div class="mast-sub">Edición <b>#19</b> &nbsp;·&nbsp; Semana del <b>1–7 dic 2026</b> &nbsp;·&nbsp; Organic + Paid + GEO</div>
+      <div class="mast-share">
+        <button class="share-chip" type="button" onclick="compartir(this)" aria-label="Compartir este radar">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
+          <span>Compartir</span>
+        </button>
+      </div>
+    </div>
+    <svg class="radar" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="#B9A8D8" stroke-width="1"/>
+      <circle cx="50" cy="50" r="31" fill="none" stroke="#B9A8D8" stroke-width="1"/>
+      <circle cx="50" cy="50" r="16" fill="none" stroke="#B9A8D8" stroke-width="1"/>
+      <line x1="50" y1="4" x2="50" y2="96" stroke="#B9A8D8" stroke-width="1"/>
+      <line x1="4" y1="50" x2="96" y2="50" stroke="#B9A8D8" stroke-width="1"/>
+      <g class="sweep-g">
+        <defs>
+          <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#C9A9EE" stop-opacity="0"/>
+            <stop offset="1" stop-color="#C9A9EE" stop-opacity="0.7"/>
+          </linearGradient>
+        </defs>
+        <path d="M50 50 L50 4 A46 46 0 0 1 92 42 Z" fill="url(#sw)"/>
+        <line x1="50" y1="50" x2="50" y2="4" stroke="#AC8DE6" stroke-width="1.4"/>
+      </g>
+      <circle class="blip" cx="66" cy="34" r="2.6" fill="#EC9CC2"/>
+      <circle class="blip b2" cx="38" cy="64" r="2.6" fill="#8FB2EC"/>
+      <circle class="blip b3" cx="70" cy="62" r="2.6" fill="#AC8DE6"/>
+    </svg>
+  </header>
+
+  <!-- TELEMETRY -->
+  <div class="telemetry">
+    <span><span class="dot">●</span> <b>20</b> señales detectadas</span>
+    <span><span class="dot">●</span> <b>5</b> canales + eventos</span>
+    <span><span class="dot">●</span> Fuentes <b>EN + ES</b>, sin duplicados</span>
+    <span><span class="dot">●</span> Barrido: <b>1–7 dic</b></span>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="eyebrow">Señal de la semana</p>
+    <h2>Search Console ya muestra cuántos clics le manda a cada sitio la IA de Google</h2>
+    <p>Desde el 1 de diciembre, el informe de IA generativa de Search Console suma clics y tasa de clics de AI Overviews y AI Mode, además de las impresiones que ya mostraba, con detalle por página, país, dispositivo y fecha, para sitios de todo el mundo. Lo mismo llega al informe de Discover. Google anunció además, en el informe de Insights, grupos de consultas: reúne búsquedas parecidas en temas principales, temas al alza y temas a la baja, y para cada grupo con más de 100 impresiones muestra en qué tramo de cuota de impresiones está el sitio, en cinco bandas de 0–20% a 80–100%. Esta parte se despliega de forma gradual en las próximas semanas. Hay límites claros: AI Overviews y AI Mode vienen sumados, sin filtro para separarlos, no hay consultas individuales ni posición, y un desarrollador reportó que estos datos todavía no salen por la API. Google explica que no muestra las consultas porque las búsquedas con IA son casi únicas y hay que proteger la privacidad. Para una agencia es la primera cifra oficial de tráfico desde la IA de Google: conviene guardar desde ya una línea base por cliente, antes de que llegue la core update de diciembre.</p>
+    <p class="src" style="margin-top:12px;"><b>Fuentes de la historia</b> · <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights">Google Search Central Blog</a>, <a href="https://searchengineland.com/google-search-console-adds-ai-click-data-query-groups-impression-share-more-503204">Search Engine Land</a>, <a href="https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/">Search Engine Journal</a>, <a href="https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html">Search Engine Roundtable</a>, <a href="https://www.indiehackers.com/post/googles-new-ai-clicks-report-isn-t-in-the-search-console-api-we-checked-before-building-it-into-our-dashboard-vfHe0c8CcpslMY7n3Cmi">Indie Hackers</a></p>
+    <div class="hero-stat">
+      <p class="eyebrow">El dato de la semana</p>
+      <div class="statband">
+        <div class="num">13,6%</div>
+        <div class="cap">de los clics que Google le envió a un sitio típico entre septiembre y noviembre vino de AI Overviews y AI Mode, según Siege Media con datos de Search Console de 143 sitios. En ese periodo los clics desde la IA subieron 1% frente a los tres meses previos y los de resultados normales cayeron 14%. Ojo: Siege vende servicios de GEO.</div>
+      </div>
+      <p class="src" style="margin-top:10px;"><b>Fuente del dato</b> · <a href="https://www.siegemedia.com/research/google-ai-ctr">Siege Media</a>, <a href="https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770">Search Engine Land</a></p>
+    </div>
+  </section>
+
+  <!-- CATEGORY TABS -->
+  <nav class="cat-tabs" role="tablist" aria-label="Categorías del radar">
+    <button class="cat-tab tab-organic" type="button" role="tab" aria-selected="true" data-target="s-organic">Organic</button>
+    <button class="cat-tab tab-paid" type="button" role="tab" aria-selected="false" data-target="s-paid">Paid</button>
+    <button class="cat-tab tab-geo" type="button" role="tab" aria-selected="false" data-target="s-geo">GEO</button>
+    <button class="cat-tab tab-social" type="button" role="tab" aria-selected="false" data-target="s-social">Social</button>
+    <button class="cat-tab tab-science" type="button" role="tab" aria-selected="false" data-target="s-science">Ciencia</button>
+  </nav>
+
+  <!-- ORGANIC -->
+  <section class="section s-organic">
+    <div class="sec-head">
+      <span class="tag">ORGANIC</span>
+      <span class="lead">Algoritmo · SERP · Search Console</span>
+      <span class="count">03 señales</span>
+    </div>
+    <article class="item">
+      <h3>Google junta en una sola guía sus consejos para aparecer en la búsqueda con IA y repite que no hace falta un llms.txt</h3>
+      <p>El 2 de diciembre Google eliminó su antigua página «AI features and your website» y la redirigió a una guía única sobre cómo optimizar un sitio para las funciones de IA generativa de Search. La guía insiste en que, para Google, optimizar para la búsqueda con IA sigue siendo SEO, y que no se necesitan archivos llms.txt, marcado especial ni versiones en Markdown. El 1 de diciembre le agregó consejos para leer los nuevos datos de IA en Search Console, como detectar páginas visibles de forma constante o con alta tasa de clics.</p>
+      <p class="why">Es la respuesta oficial para clientes que piden un llms.txt o una versión especial para la IA: Google dice que no hace falta. El trabajo sigue siendo que las páginas estén indexadas y sean elegibles para mostrar fragmentos.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://developers.google.com/search/updates">Google Search Central</a><span>·</span><a href="https://ppc.land/google-drops-its-18-month-old-ai-search-help-page-as-mostly-outdated/">PPC Land</a><span>·</span><a href="https://blog.rudrakasturi.com/google-consolidates-ai-search-documentation/">Rudra Kasturi</a></div>
+    </article>
+    <article class="item">
+      <h3>WordPress 7.2 crea en todos los sitios una dirección /random/ que lleva a un artículo al azar</h3>
+      <p>La versión 7.2 de WordPress, prevista para el 8 de diciembre, agrega por defecto una dirección /random/ que hace una redirección temporal (302) a un artículo publicado elegido al azar, con variantes por categoría, autor y tipo de contenido. No trae un interruptor en la configuración: para apagarla hay que usar un filtro en el código o un plugin. Relevant Audience advierte que buscadores y rastreadores de IA pueden encontrar esa dirección y ver contenido distinto cada vez, incluso páginas pobres que el sitio había sacado del índice.</p>
+      <p class="why">Antes de actualizar sitios de clientes en WordPress, decide si desactivar /random/ o bloquearla para rastreadores, y revisa después en Search Console que no aparezca en los informes de rastreo.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://make.wordpress.org/core/2026/11/05/your-content-is-going-to-get-more-random/">Make WordPress Core</a><span>·</span><a href="https://www.relevantaudience.com/seo/wordpress-7-2-random-redirect-default/">Relevant Audience</a><span>·</span><a href="https://searchenginejournal.com/wordpress-7-2-seo-ai-changes/597616">Search Engine Journal</a></div>
+    </article>
+    <article class="item">
+      <h3>Si buscas el nombre de un sitio en AI Mode, Google ahora muestra primero una ficha de ese sitio con sus enlaces internos</h3>
+      <p>Search Engine Roundtable informó el 4 de diciembre que AI Mode muestra, para búsquedas de navegación, una tarjeta del sitio con el mismo aspecto que el primer resultado web y sus enlaces a secciones internas. A veces aparece sola y otras veces con una respuesta de IA debajo. Rajan Patel, vicepresidente de ingeniería de Search en Google, confirmó el despliegue en X y dijo que revisará si los casos sin respuesta debajo son un error o una variación normal.</p>
+      <p class="why">Las búsquedas de marca en AI Mode vuelven a llevar al sitio oficial. Revisa que los enlaces internos que Google muestra para cada cliente apunten a páginas útiles y vigentes.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://seroundtable.com/google-ai-mode-navigational-site-feature-42688.html">Search Engine Roundtable</a></div>
+    </article>
+  </section>
+
+  <!-- PAID -->
+  <section class="section s-paid">
+    <div class="sec-head">
+      <span class="tag">PAID</span>
+      <span class="lead">Google Ads · Automation · Policy</span>
+      <span class="count">05 señales</span>
+    </div>
+    <article class="item">
+      <h3>Google dejará de mostrar anuncios de Shopping en Italia desde el 16 de diciembre, por una orden judicial en trámite</h3>
+      <p>Google avisó a los anunciantes que, a más tardar la mañana del 16 de diciembre, retirará de forma temporal en Italia los anuncios de Shopping, los de servicios de comparación de precios y los de inventario local en Search, Imágenes y Lens. Lo hace en respuesta a una solicitud de medida cautelar, sin decir quién la pidió ni cuánto durará. Los anuncios de texto, YouTube Shopping, Display y las fichas gratuitas de productos siguen, y Google promete una nueva experiencia de Shopping para todo el Espacio Económico Europeo en enero de 2027.</p>
+      <p class="why">Para clientes con venta en Italia, mueve presupuesto de Shopping a búsqueda, Performance Max sin Shopping o redes antes de Navidad. Muestra hasta qué punto la regulación ya puede apagar un formato completo de un día para otro.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://seroundtable.com/google-shopping-ads-italy-removal-42672.html">Search Engine Roundtable</a><span>·</span><a href="https://ppc.land/google-to-halt-shopping-ads-in-italy-nine-days-before-christmas/">PPC Land</a></div>
+    </article>
+    <article class="item">
+      <h3>Google Ads agrega a la página de destino un botón propio para llamar o escribir por WhatsApp, activado por defecto</h3>
+      <p>Las «featured actions» son un banner que Google pone arriba de la página de destino del anunciante cuando alguien llega desde un anuncio de búsqueda en la app de Google. Ofrece una sola acción, como llamar, escribir por WhatsApp o pedir una demostración, y Google elige cuál mostrar a cada visitante. Viene activado en las campañas elegibles y se desactiva por acción en Administración, Configuración de la cuenta.</p>
+      <p class="why">En LATAM, donde WhatsApp es el canal de contacto principal, puede subir los contactos, pero también tapar el formulario del cliente. Decide cuenta por cuenta si dejarlo activo y mide las conversiones antes y después.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://seroundtable.com/google-ads-featured-actions-42655.html">Search Engine Roundtable</a><span>·</span><a href="https://www.relevantaudience.com/google-ads-en/google-ads-featured-actions-beta/">Relevant Audience</a></div>
+    </article>
+    <article class="item">
+      <h3>Las palabras clave de concordancia exacta y de frase ya pueden mostrar anuncios en AI Overviews y AI Mode</h3>
+      <p>Google actualizó en diciembre su página de ayuda sobre anuncios en las experiencias con IA de Search. Ahora dice que las palabras clave exactas y de frase pueden activar anuncios en AI Overviews y AI Mode cuando la búsqueda muestra una intención comercial directa, aunque no en preguntas amplias o exploratorias. Hasta hace un año, Google decía que solo la concordancia amplia podía aparecer dentro de AI Overviews.</p>
+      <p class="why">Ya no hace falta pasar todo a concordancia amplia para estar en las respuestas con IA. Revisa en los informes de términos de búsqueda qué consultas de cada cliente se están mostrando ahí.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://seroundtable.com/google-ads-exact-phrase-match-ai-42680.html">Search Engine Roundtable</a><span>·</span><a href="https://support.google.com/google-ads/answer/18826097?hl=en">Ayuda de Google Ads</a></div>
+    </article>
+    <article class="item">
+      <h3>Las campañas Performance Max nuevas toman imágenes de la página de destino por defecto desde el 4 de diciembre</h3>
+      <p>Según el blog de desarrolladores de Google Ads, desde el 4 de diciembre la extracción de imágenes queda activada por defecto en toda campaña Performance Max nueva, aunque la cuenta tenga apagada la opción de imágenes dinámicas. Las campañas existentes mantienen su configuración, y quien no quiera esas imágenes debe desactivarlo campaña por campaña.</p>
+      <p class="why">Riesgo de marca: las campañas nuevas pueden usar fotos de la web que el cliente no aprobó para anuncios. Agrega este ajuste a la lista de revisión al crear cualquier Performance Max.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in">Google Ads Developer Blog</a><span>·</span><a href="https://ppc.land/google-turns-on-pmax-image-extraction-by-default-from-december-4/">PPC Land</a><span>·</span><a href="https://searchenginejournal.com/google-pmax-image-extraction-default/599475/">Search Engine Journal</a></div>
+    </article>
+    <article class="item">
+      <h3>El Black Friday chileno vendió 7,8% menos que en 2025, pero el comercio en línea ya es 59% del total</h3>
+      <p>El balance preliminar de la Cámara de Comercio de Santiago registra ventas por US$501 millones y 10,9 millones de transacciones, bajo los US$570 millones que había proyectado. Las ventas en línea sumaron US$298 millones, con 5,5% más operaciones pero 4,1% menos ingresos, y las tiendas físicas cayeron 12,8%. El dólar sobre los $1.030 pesó en el resultado.</p>
+      <p class="why">Más pedidos con ticket más bajo: para las campañas de Navidad de clientes chilenos conviene priorizar productos de menor precio y medir por número de compras, no solo por ingresos.</p>
+      <div class="meta"><span class="chip es">ES</span><a href="https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/03/back-friday-2026-cierra-con-ventas-por-us-501-millones-y-registra-caida-del-78-frente-a-2025.shtml">BioBioChile</a><span>·</span><a href="https://www.radioagricultura.cl/noticias/nacional/black-friday-2026-cerro-con-ventas-por-us501-millones-crecieron-las-compras-online-y-cayeron-las-presenciales_20261203/">Radio Agricultura</a></div>
+    </article>
+  </section>
+
+  <!-- GEO -->
+  <section class="section s-geo">
+    <div class="sec-head">
+      <span class="tag">GEO</span>
+      <span class="lead">AI Search · Citations · LLMO</span>
+      <span class="count">03 señales</span>
+    </div>
+    <article class="item">
+      <h3>Gemini 4 Live ya responde por voz en Search Live, en menos de medio segundo</h3>
+      <p>Google presentó el 2 de diciembre Gemini 4 Live, su modelo para conversaciones de voz, y dijo que ya se está desplegando en Search Live, la búsqueda por voz y cámara de Google. Según PPC Land, empieza a hablar en 0,39 segundos, frente a más de un segundo del modelo anterior. Google también lanzó Gemini 4 Live Translate para más de 70 idiomas.</p>
+      <p class="why">La búsqueda conversacional por voz se vuelve más fluida. Las respuestas cortas y claras, en lenguaje hablado, ganan peso en el contenido de clientes con consultas locales o de servicio.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://seroundtable.com/google-search-live-gemini-4-42668.html">Search Engine Roundtable</a><span>·</span><a href="https://androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/">Android Authority</a><span>·</span><a href="https://ppc.land/googles-gemini-4-live-cuts-spoken-reply-delay-to-0-39-seconds/">PPC Land</a></div>
+    </article>
+    <article class="item">
+      <h3>Un documento interno anticipa que Google Search se convertirá en un agente personal desde 2027 (unconfirmed)</h3>
+      <p>Business Insider revisó una hoja de ruta interna de Google que describe un «agente de conocimiento personal»: un producto que une buscador, chatbot y asistente, más proactivo que el Search actual y basado en los intereses, creadores favoritos, suscripciones y proyectos de cada persona. La hoja de ruta cubre 2027 en adelante, no da fecha de lanzamiento y Google no quiso comentar.</p>
+      <p class="why">Es una filtración, no un anuncio. Pero apunta a resultados cada vez más personales, donde la visibilidad de una marca dependerá también de lo que cada usuario ya sigue y consume.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://seroundtable.com/google-search-personal-knowledge-agent-42644.html">Search Engine Roundtable</a><span>·</span><a href="https://androidauthority.com/google-search-personal-knowledge-agent-3741411">Android Authority</a><span>·</span><a href="https://www.techrepublic.com/article/news-google-search-ai-agent-connected-apps/">TechRepublic</a></div>
+    </article>
+    <article class="item">
+      <h3>OpenAI dice que los anuncios de ChatGPT ya facturan a un ritmo de US$3.000 millones al año</h3>
+      <p>La directora financiera de OpenAI, Sarah Friar, dijo en un evento de Axios a inicios de diciembre que el negocio de anuncios de ChatGPT llegó a una tasa anualizada de US$3.000 millones. Críticos citados por CryptoBriefing señalan que la cifra proyecta a todo el año las ventas de un solo día festivo de compras. Además, el sitio de anuncios de OpenAI ofrece a anunciantes nuevos duplicar su primera inversión con crédito hasta el 31 de diciembre.</p>
+      <p class="why">ChatGPT ya es un canal pagado con escala. Vale la pena una prueba acotada con crédito gratis para clientes de comercio electrónico antes de fin de año.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://cryptobriefing.com/openai-ads-run-rate-cyber-monday-criticism/">CryptoBriefing</a><span>·</span><a href="https://news.sulat.com/2026/12/06/chatgpt-ads-explained/">Sulat AI &amp; Tech News</a></div>
+    </article>
+  </section>
+
+  <!-- SOCIAL -->
+  <section class="section s-social">
+    <div class="sec-head">
+      <span class="tag">SOCIAL</span>
+      <span class="lead">Social SEO · Social Search</span>
+      <span class="count">03 señales</span>
+    </div>
+    <article class="item">
+      <h3>Instagram deja de recomendar contenido realista hecho con IA que no esté etiquetado</h3>
+      <p>Meta anunció el 2 de diciembre que las imágenes, videos y audios realistas hechos con IA sin la etiqueta correspondiente no podrán aparecer en recomendaciones a nuevas audiencias en Instagram, aunque siguen publicados. Los perfiles que lo repitan pierden por completo la elegibilidad para ser recomendados. Meta detecta el contenido por lo que declara el creador y por los metadatos C2PA e IPTC que agregan algunas herramientas de IA.</p>
+      <p class="why">Para marcas y creadores que trabajan con imágenes generadas, etiquetar ya es condición para tener alcance. Agrégalo a los procesos de publicación de clientes y de influencers.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/">TechCrunch</a><span>·</span><a href="https://www.digitaltrends.com/social-media/instagram-unlabeled-ai-posts-recommendations/">Digital Trends</a><span>·</span><a href="https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations">The Next Web</a></div>
+    </article>
+    <article class="item">
+      <h3>YouTube lanza YouTube Insights para ver tendencias, conversaciones de creadores y la presencia de una marca</h3>
+      <p>Google presentó el 3 de diciembre YouTube Insights, la evolución de Insights Finder. Usa IA para detectar tendencias, sigue de qué hablan los creadores y suma una vista en beta de la presencia pagada y orgánica de una marca en YouTube. Se despliega desde ese día para anunciantes y agencias elegibles.</p>
+      <p class="why">Sirve para planificar contenido de YouTube con datos de lo que se está buscando y comentando, no solo con palabras clave de Google. Pide acceso para las cuentas de clientes con inversión en video.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://blog.google/products/ads-commerce/youtube-insights-launch/">Google Blog</a><span>·</span><a href="https://www.emarketer.com/content/youtube-new-marketing-insights-hub-gives-brands-more-relevant-opportunities-act-on">eMarketer</a></div>
+    </article>
+    <article class="item">
+      <h3>Las cuentas de YouTube, Instagram, TikTok y X en Search Console ya muestran sus clics desde la IA de Google</h3>
+      <p>Junto con la novedad de esta semana, Google extendió el informe de IA generativa a las propiedades de plataforma de Search Console, que permiten verificar cuentas de YouTube, Instagram, TikTok y X. Ahora esas cuentas ven clics, impresiones y tasa de clics de sus publicaciones en AI Overviews y AI Mode.</p>
+      <p class="why">Por primera vez se puede medir cuánto tráfico lleva la IA de Google a los videos y posts de una marca. Si los clientes aún no verificaron sus redes en Search Console, es el momento.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://searchengineland.com/google-search-console-adds-ai-click-data-query-groups-impression-share-more-503204">Search Engine Land</a><span>·</span><a href="https://thenextweb.com/news/google-search-console-ai-clicks-favorites">The Next Web</a></div>
+    </article>
+  </section>
+
+  <!-- CIENCIA -->
+  <section class="section s-science">
+    <div class="sec-head">
+      <span class="tag">CIENCIA</span>
+      <span class="lead">Papers · Investigación · Métodos</span>
+      <span class="count">03 señales</span>
+    </div>
+    <article class="item">
+      <h3>Las IA con búsqueda web casi nunca buscan lo que el usuario escribió tal cual</h3>
+      <p>En «An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs», publicado en arXiv el 2 de diciembre, Kizzy Terra y Diogo Cortiz proponen un método para auditar desde fuera las búsquedas que hacen los modelos de lenguaje. Lo aplicaron a modelos de OpenAI, Anthropic, Google y DeepSeek: de 960 pruebas, 815 activaron una búsqueda, que generó 2.015 consultas derivadas, 17.354 fuentes recuperadas y 3.567 fuentes citadas. Solo 9% de las consultas derivadas coincidía con la pregunta original, y ninguna en el sistema de OpenAI.</p>
+      <p class="why">Confirma que para aparecer en la IA hay que cubrir las preguntas relacionadas que el modelo inventa, no solo la palabra clave principal. Diogo Cortiz es investigador en Brasil.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://arxiv.org/abs/2612.03698">arXiv 2612.03698 · Terra y Cortiz</a><span>·</span><a href="https://www.opentrain.ai/papers/an-approach-to-the-external-auditing-of-query-fan-out-derived-queries-sources-an--arxiv-2612.03698/">OpenTrain</a></div>
+    </article>
+    <article class="item">
+      <h3>Dos herramientas de analítica SEO pueden diferir hasta 27 veces al estimar el tráfico de la misma página</h3>
+      <p>En «User First Intelligence: Three Measurements of Search and AI-Answer Analytics (SEO and GEO/AEO), and a Knowledge-Graph Framework for Query Discovery Beyond Search Volume», Venkata Pagadala compara plataformas comerciales sobre las páginas de códigos de área de una empresa de telecomunicaciones. Para el mismo mes, las visitas mensuales estimadas difieren entre 7,5 y 27,1 veces. El autor concluye que tráfico y fuentes citadas deben medirse por separado en cada herramienta y cada superficie de respuesta.</p>
+      <p class="why">Una cifra de tráfico de una herramienta externa no es un dato duro. En informes a clientes, usa Search Console y la analítica propia como base y cita siempre de qué herramienta sale cada estimación.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://arxiv.org/pdf/2611.19655">arXiv 2611.19655 · Venkata Pagadala</a></div>
+    </article>
+    <article class="item">
+      <h3>Google recupera menos de 10% de las páginas que cita ChatGPT</h3>
+      <p>En «Understanding ChatGPT Citations: Evidence from Production Web Search Across Model Generations», Yunxuan Jiang, Shiqi Zhang, Anqi Xing, Xiangyu Chang y Xiaokui Xiao enviaron las mismas preguntas unas 4.200 veces a cuatro versiones de ChatGPT entre marzo y julio de 2026. La API de OpenAI con búsqueda web fue la que más se acercó a las citas reales, mientras que los resultados de Google solo recuperaron menos de 10% de las direcciones citadas. Las coincidencias mejoran al comparar por dominio o por marca en vez de por dirección exacta.</p>
+      <p class="why">Rankear en Google no asegura salir citado en ChatGPT. Al medir GEO, registra la presencia por dominio y por marca, no solo por URL, y repite las consultas varias veces porque las respuestas cambian.</p>
+      <div class="meta"><span class="chip en">EN</span><a href="https://alphaxiv.org/abs/2610.15382v1">arXiv 2610.15382 · Jiang, Zhang, Xing, Chang y Xiao</a><span>·</span><a href="https://www.comp.nus.edu.sg/~s-zhang/blog/chatgpt-citations.html">Blog de los autores (NUS)</a></div>
+    </article>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="section s-events">
+    <div class="sec-head">
+      <span class="tag">EVENTOS</span>
+      <span class="lead">SEO · GEO · Search · Digital Marketing</span>
+      <span class="count">próximos</span>
+    </div>
+    <div class="ev">
+      <div class="when">6–7 abr<span>2027</span></div>
+      <div class="what"><h4><a href="https://www.searchenginejournal.com/seo/seo-conferences/">SMX Munich</a></h4><p>Conferencia de SEO, PPC y búsqueda con IA en el ICM de Múnich, con talleres el 5 de abril.</p></div>
+      <div class="where">Múnich, Alemania<span class="eu">Presencial</span></div>
+    </div>
+    <div class="ev">
+      <div class="when">15–16 abr<span>2027</span></div>
+      <div class="what"><h4><a href="https://saaslinks.net/blog/seo-conferences-2027">brightonSEO</a></h4><p>Edición de primavera de una de las conferencias de SEO más grandes de Europa, según el listado de Saaslinks. Verificar fecha.</p></div>
+      <div class="where">Brighton, Reino Unido<span class="eu">Presencial</span></div>
+    </div>
+    <div class="ev">
+      <div class="when">8–9 jun<span>2027</span></div>
+      <div class="what"><h4><a href="https://myseo.app/conferences/seo/">SMX Paris</a></h4><p>Edición francesa de la conferencia de search marketing SMX, según el listado de MySEO. Verificar fecha.</p></div>
+      <div class="where">París, Francia<span class="eu">Presencial</span></div>
+    </div>
+    <div class="ev">
+      <div class="when">8–9 sep<span>2027</span></div>
+      <div class="what"><h4><a href="https://congreso.america-digital.com/programa-america-digital-latam-2027.pdf">Congreso America Digital</a></h4><p>Congreso de IA, tecnología y negocios en Espacio Riesco, con una sesión sobre novedades de SEO para 2027 en su foro de marketing digital, según su programa oficial.</p></div>
+      <div class="where">Santiago, Chile<span class="latam">LATAM</span></div>
+    </div>
+    <div class="ev">
+      <div class="when">9–10 sep<span>2027</span></div>
+      <div class="what"><h4><a href="https://saaslinks.net/blog/seo-conferences-2027">brightonSEO San Diego</a></h4><p>Edición estadounidense de brightonSEO, según el listado de Saaslinks. Verificar fecha.</p></div>
+      <div class="where">San Diego, EE. UU.<span>Presencial</span></div>
+    </div>
+    <div class="ev">
+      <div class="when">20–22 sep<span>2027</span></div>
+      <div class="what"><h4><a href="https://myseo.app/conferences/seo/">SMX Advanced</a></h4><p>Conferencia avanzada de search marketing. Un listado la ubica en Boston, pero otros dan fechas distintas. Verificar fecha.</p></div>
+      <div class="where">Boston, EE. UU.<span>Presencial</span></div>
+    </div>
+  </section>
+
+  <!-- WATCHLIST -->
+  <section class="radarbox">
+    <h2>En el radar</h2>
+    <p class="rb-sub">Se está formando — vigilar próximas semanas</p>
+    <div class="rb-item">
+      <span class="date">dic</span>
+      <span class="txt"><b>La core update de diciembre sigue sin fecha.</b> Google la anunció el 24 de noviembre y repitió que no está activa. En Search Engine Roundtable se comenta que la regla de ranking justo del regulador británico, que exige avisar cambios importantes, rige desde el 17 de diciembre, por lo que podría empezar cerca del 15. Es especulación (unconfirmed). <a href="https://seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html">Search Engine Roundtable</a> · <a href="https://refineragency.com/insights/google-december-2026-core-update">Refiner</a> · <a href="https://soycarlosgonzalez.com/actualidad/google-preanuncia-core-update-diciembre-2026/">Soy Carlos González (ES)</a></span>
+    </div>
+    <div class="rb-item">
+      <span class="date">9 dic</span>
+      <span class="txt"><b>Los anunciantes de ChatGPT conectarán apps de terceros por defecto.</b> Desde el 9 de diciembre, las apps de socios aprobados podrán conectarse a las cuentas de ChatGPT Ads salvo que el anunciante se haya excluido antes del 8. Las agencias deben revisar qué herramientas externas quedan con acceso a los datos de cada cliente. <a href="https://searchengineland.com/chatgpt-ads-to-enable-third-party-partner-app-access-by-default-503031">Search Engine Land</a></span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div class="foot">
+    <b>Search Engine Marketing / Weekly Radar</b> — barrido del 1 al 7 de diciembre de 2026, publicado el lunes 7 de diciembre.<br>
+    Barrido semanal de fuentes EN + ES · cada historia aparece una sola vez · verifica fechas de despliegue y de eventos en la fuente antes de accionar con clientes.
+    <div class="foot-links">
+      <a class="li" href="https://www.linkedin.com/in/orian-rendon/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        Oriana Rendón
+      </a>
+      <a class="arch" href="archivo.html">Ediciones anteriores →</a>
+      <button class="share-chip" type="button" onclick="compartir(this)" aria-label="Compartir este radar">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
+        <span>Compartir</span>
+      </button>
+    </div>
+  </div>
+
+</div>
+
+
+<script>
+async function compartir(btn){
+  const data = {
+    title: 'Search Engine Marketing / Weekly Radar',
+    text: 'Lo más relevante de la semana en SEO, GEO y search. Nueva edición cada lunes — guárdalo en tus favoritos.',
+    url: 'https://semradarnews.netlify.app/'
+  };
+  if (navigator.share) {
+    try { await navigator.share(data); } catch(e) { /* usuario canceló */ }
+  } else {
+    const lbl = btn.querySelector('span');
+    try {
+      await navigator.clipboard.writeText(data.url);
+      lbl.textContent = '¡Enlace copiado!';
+    } catch(e) {
+      window.prompt('Copia el enlace:', data.url);
+    }
+    setTimeout(() => { lbl.textContent = 'Compartir'; }, 2000);
+  }
+}
+
+/* Enlaces externos: abrir en pestaña nueva sin sacar al lector del digest.
+   Los enlaces internos (href="archivo.html") no se tocan. */
+document.querySelectorAll('a[href^="http"]').forEach(a => { a.target='_blank'; a.rel='noopener'; });
+
+/* Pestañas de categorías. El ocultamiento inicial lo hace SOLO este script:
+   sin JavaScript, las cinco secciones quedan visibles (fallback sin pérdidas). */
+(function(){
+  const tabs = Array.from(document.querySelectorAll('.cat-tabs .cat-tab'));
+  const cats = ['s-organic','s-paid','s-geo','s-social','s-science'];
+  function activar(target){
+    cats.forEach(c => {
+      const sec = document.querySelector('.section.' + c);
+      if (sec) sec.style.display = (c === target) ? '' : 'none';
+    });
+    tabs.forEach(t => {
+      const on = t.dataset.target === target;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
+  /* Si el lector ya bajó (la barra va pegada arriba), al elegir una categoría
+     lo llevamos suavemente al inicio de esa sección, justo bajo la barra. */
+  const bar = document.querySelector('.cat-tabs');
+  function irASeccion(target){
+    const sec = document.querySelector('.section.' + target);
+    if (!sec || !bar) return;
+    if (bar.getBoundingClientRect().top <= 0) {
+      const y = sec.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - 8;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    }
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => { activar(t.dataset.target); irASeccion(t.dataset.target); });
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      const dir = e.key === 'ArrowRight' ? 1 : -1;
+      const next = tabs[(i + dir + tabs.length) % tabs.length];
+      next.focus();
+      activar(next.dataset.target);
+      irASeccion(next.dataset.target);
+    });
+  });
+  activar('s-organic');
+})();
+</script>
+</body>
+</html>
