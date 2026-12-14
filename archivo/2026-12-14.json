@@ -1,0 +1,355 @@
+{
+  "edicion": 20,
+  "fecha": "2026-12-14",
+  "semana": "8–14 dic 2026",
+  "items": [
+    {
+      "seccion": "SEÑAL DE LA SEMANA",
+      "titular": "Google lanzó y terminó en poco más de un día su actualización contra spam de diciembre, mientras la core update anunciada sigue sin fecha",
+      "resumen": "El 8 de diciembre Google empezó a desplegar su actualización contra spam de diciembre, para todos los países e idiomas, y el 9 de diciembre su panel de estado la dio por terminada, aunque había avisado que podía tardar hasta dos semanas. Google no la había anunciado con anticipación. Es distinta de la core update de diciembre, que Google adelantó el 24 de noviembre y que al cierre de esta edición todavía no empezaba. Google recuerda que los sitios que corrijan infracciones de sus políticas pueden mejorar con el tiempo, pero lo que se había ganado con enlaces spam no se recupera. Para una agencia, la fecha ayuda a separar causas: una caída que empezó el 8 o el 9 de diciembre apunta al spam update y no a la core update, que llegará después.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/"
+        },
+        {
+          "nombre": "Marketing4eCommerce",
+          "url": "https://marketing4ecommerce.net/en/google-completes-spam-update-december-2026/"
+        },
+        {
+          "nombre": "Ma-no (ES)",
+          "url": "https://www.ma-no.org/es/web-marketing/seo-sem/google-completa-su-actualizacion-ant-spam-en-un-dia-y-crece-la-volatilidad"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/up-to-a-week-up-to-two-googles-december-spam-update-took-28-hours/"
+        },
+        {
+          "nombre": "HackerNoon",
+          "url": "https://hackernoon.com/google-rolls-out-its-december-2026-spam-update-the-fifth-this-year"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google actualiza la guía de sus evaluadores de calidad y pide castigar las fechas falsas en páginas viejas",
+      "resumen": "El 10 de diciembre Google publicó una nueva versión de las pautas que usan sus evaluadores humanos de calidad, la primera en unos 15 meses: pasa de 182 a 189 páginas. Suma una sección sobre páginas con contenido desactualizado, donde una fecha falsa para hacer pasar un texto viejo como nuevo merece la nota más baja, y otras sobre preguntas que combinan varias ideas y sobre contenido levemente engañoso. Google dice que son aclaraciones y que no cambia su forma de calificar.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/seo/google-rater-guidelines-outdated-content-fake-dates/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Los datos de clics desde la IA de Google ya se pueden descargar por la API de Search Console",
+      "resumen": "Desde el 9 de diciembre la API de Search Console acepta un nuevo parámetro que devuelve clics, impresiones y tasa de clics de AI Overviews y AI Mode, con historial desde el 18 de mayo de 2026. Mantiene los límites del informe: no entrega consultas ni posición promedio para estos datos. La misma actualización suma a la API y a la exportación a BigQuery las propiedades de cuentas de Instagram, TikTok, X y YouTube.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-sc-ai-api-access-42726.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-puts-its-ai-search-clicks-on-tap-back-to-may-18/"
+        },
+        {
+          "nombre": "The Keyword",
+          "url": "https://www.thekeyword.co/news/search-console-api-ai-overviews-data"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google publicó lo más buscado en Chile en 2026: el Mundial encabezó la lista",
+      "resumen": "El 9 de diciembre Google publicó «El Año en Búsquedas» de Chile. El Mundial de Fútbol 2026 encabezó la lista general y entre los temas locales aparecen las inundaciones en la Región Metropolitana, la filtración de datos de Rutify, el fenómeno de El Niño y el precio de los combustibles. Google no ordena por volumen sino por cuánto creció el interés frente a 2025, con búsquedas del 1 de enero al 23 de noviembre.",
+      "idioma": "ES",
+      "fuentes": [
+        {
+          "nombre": "Emol",
+          "url": "https://www.emol.com/noticias/Tendencias/2026/12/09/1219454/busquedas-chilenos-google-2026.html"
+        },
+        {
+          "nombre": "The Clinic",
+          "url": "https://www.theclinic.cl/2026/12/09/google-chile-2026-busquedas/"
+        },
+        {
+          "nombre": "CNN Chile",
+          "url": "https://www.cnnchile.com/bits/desde-el-mundial-hasta-los-therian-que-fue-lo-mas-buscado-en-google-en-chile-durante-2026/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/chiles-team-stayed-home-but-the-world-cup-still-led-its-google-searches/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google prueba anuncios para la etapa en que la gente recién investiga, y dice que está rehaciendo sus anuncios para la búsqueda con IA",
+      "resumen": "En el evento Fortune Brainstorm AI, el 7 de diciembre, Nick Fox, vicepresidente sénior de conocimiento e información de Google, contó que hace pocas semanas empezó un piloto de anuncios para preguntas de investigación temprana, que describió como anuncios de descubrimiento. Dijo que Google nunca tuvo un producto publicitario para esa etapa y que está rehaciendo sus anuncios para la búsqueda con IA en vez de meter los formatos actuales en las respuestas. No dio mercados, precios ni anunciantes.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Fortune",
+          "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google Ads separa en Search Insights los resultados de cada función de IA",
+      "resumen": "Search Engine Land informó el 11 de diciembre que el informe Search Insights de Google Ads ahora desglosa clics, impresiones, costo y conversiones según la función de IA que intervino en el anuncio, en campañas de búsqueda, AI Max y Performance Max. El cambio lo detectó primero Arpan Banerjee en LinkedIn.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-ads-adds-ai-feature-performance-breakdowns-to-search-insights-504222"
+        },
+        {
+          "nombre": "Dr. Web",
+          "url": "https://www.drweb.de/google-ads-search-insights-ki-funktionen/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Merchant Center junta en un solo panel cómo los precios y descuentos afectan los clics a la tienda",
+      "resumen": "Desde el 7 de diciembre, la página de precios de Merchant Center muestra arriba un resumen llamado «Cómo afectan los precios a los clics a tu tienda online», que reúne los clics ligados a precios de oferta, promociones, cambios de precio y descuentos automáticos. Antes las sugerencias de precio de oferta y su reporte estaban en informes distintos.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-merchant-center-unified-pricing-view-42706.html"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/google-ads-en/merchant-center-unified-pricing-view-promotions-report/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/merchant-centers-promotions-report-loses-sale-price-clicks-to-new-scorecard/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google Ads deja descartar recomendaciones por un plazo a elección, de 7 días a 6 meses",
+      "resumen": "Al descartar una recomendación en Google Ads ahora hay que elegir qué descartar y por cuánto tiempo: 7 días, 30 días, 60 días, 6 meses o una fecha de término propia. Se puede descartar una recomendación o todas las actuales y futuras de la cuenta.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Google Analytics suma un informe con el tráfico que llega desde AI Overviews y AI Mode",
+      "resumen": "El 10 de diciembre Google agregó a Google Analytics un informe de IA generativa que toma los datos de la propiedad de Search Console vinculada y muestra impresiones, clics y tasa de clics de AI Overviews y AI Mode por página, con filtros de país y dispositivo. No muestra qué hicieron después esos visitantes en el sitio y AI Overviews y AI Mode siguen sumados.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html"
+        },
+        {
+          "nombre": "The Keyword",
+          "url": "https://www.thekeyword.co/news/google-analytics-generative-ai-report"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "El uso de AI Mode creció 478% en un año, y la mayoría llega desde AI Overviews",
+      "resumen": "La agencia Nectiv, con datos de Similarweb, calcula que el uso de AI Mode creció 478% en el último año y que en octubre de 2026 representó 6,8% de las búsquedas de su muestra. La puerta de entrada principal es la caja para hacer preguntas dentro de AI Overviews. Según el mismo análisis, 54% de quienes usan AI Mode vuelven a la búsqueda normal en la misma sesión.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-ai-mode-use-climbs-478-as-ai-overviews-funnel-users-in-nectiv-finds/"
+        },
+        {
+          "nombre": "Momentic",
+          "url": "https://momenticmarketing.com/seo-news/1796319844-994829"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Las notas de prensa con subtítulos claros y enlaces propios salen más citadas por la IA, según Notified",
+      "resumen": "El 8 de diciembre Notified, empresa de distribución de comunicados, publicó un estudio sobre por qué la IA cita unas notas de prensa y otras no. Encontró que los subtítulos descriptivos y los enlaces al propio sitio se asocian con más citas. Ojo: Notified vende las herramientas que promueve y no hay réplica independiente.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "GlobeNewswire",
+          "url": "https://globenewswire.com/news-release/2026/12/08/3417322/0/en/why-does-ai-cite-some-press-releases-and-skip-others-new-notified-research-explains.html"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "TikTok prueba mostrar comentarios destacados dentro de sus resultados de búsqueda",
+      "resumen": "Social Media Today informó el 7 de diciembre que TikTok muestra en algunas búsquedas un recuadro con comentarios destacados sobre el tema buscado, y al tocar «ver más» aparece una lista más larga. Es un experimento y TikTok no explicó cómo elige los comentarios.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Social Media Today",
+          "url": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/"
+        },
+        {
+          "nombre": "WeRSM",
+          "url": "https://wersm.com/tiktok-featured-comments-search-results/"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Pinterest publicó sus 21 tendencias para 2027, basadas en las búsquedas de su plataforma",
+      "resumen": "El 8 de diciembre Pinterest lanzó Pinterest Predicts 2027, con 21 tendencias de moda, belleza, hogar, comida y viajes. Una de ellas, reunirse en torno a hobbies, viene con un alza de 130% en búsquedas de pasatiempos acogedores. Pinterest asegura que 90% de lo que predijo en los últimos siete años se cumplió, una cifra propia sin verificación externa.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Social Media Today",
+          "url": "https://socialmediatoday.com/news/pinterest-shares-2027-predictions/876755"
+        },
+        {
+          "nombre": "Pinterest Business",
+          "url": "https://business.pinterest.com/en-us/content/pinterest-predicts/"
+        },
+        {
+          "nombre": "Mercado (ES)",
+          "url": "https://mercado.com.ar/tendencias/pinterest-predicts-2027-reune-21-tendencias-y-anticipa-un-giro-hacia-lo-real"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "TikTok abre un buscador de tendencias del año: escribir «2026 trends» lleva a sus listas",
+      "resumen": "Desde el 4 de diciembre, buscar «2026 trends» en TikTok abre un centro con las listas de tendencias del año y búsquedas como «music of 2026» llevan a listas por categoría. El resumen personal de cada cuenta llega más adelante en diciembre.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Beco Artes",
+          "url": "https://becoartes.com/en/tiktok-2026-recap-how-to-find"
+        },
+        {
+          "nombre": "Social Glyphs",
+          "url": "https://socialglyphs.com/tiktok/tiktok-2026-recap-year-on-tiktok/"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "La gente confía más en los AI Overviews que en los resultados normales, aunque la información de fondo sea la misma",
+      "resumen": "En «Generative AI search boosts perceived result quality regardless of the underlying information availability», publicado en arXiv el 4 de diciembre, Le Quéré, Corpus, Dong y Naaman auditan a gran escala los AI Overviews de Google y hacen un experimento preregistrado con 1.971 personas. Los participantes vieron los AI Overviews como más relevantes y más creíbles que los resultados tradicionales, haya o no buena información disponible sobre el tema.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.08402 · Le Quéré, Corpus, Dong y Naaman",
+          "url": "https://arxiv.org/abs/2612.08402"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Un modelo de teoría de juegos propone que los buscadores con IA premien el contenido útil y no los trucos de presentación",
+      "resumen": "En «Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization», Luyang Zhang, Jialu Wang y Beibei Li proponen Nash-GEO, una forma de diseñar las reglas de la plataforma para que las fuentes ganen citas aportando material de respaldo útil y no maquillando el texto. El paper se envió a arXiv el 1 de diciembre.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.00972 · Zhang, Wang y Li",
+          "url": "https://arxiv.org/abs/2612.00972"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Un banco de pruebas mide si los agentes de búsqueda con IA logran sacar la evidencia de un sitio, no solo encontrarlo",
+      "resumen": "En «Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents», John Lau, Ziheng Tan, Chenyu Lu, Sing Wing Shu y otros presentan InSite-Bench: 802 tareas en 145 sitios reales donde el agente parte de una dirección y debe encontrar la respuesta dentro del sitio, en texto, imágenes, video, gráficos o elementos interactivos. Concluyen que elegir bien la evidencia y cubrir toda la página son los puntos a mejorar.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.02456 · Lau, Tan, Lu, Shu y otros",
+          "url": "https://alphaxiv.org/abs/2612.02456"
+        },
+        {
+          "nombre": "OpenTrain",
+          "url": "https://www.opentrain.ai/papers/knowing-where-is-not-enough-evaluating-multimodal-evidence-acquisition-in-search--arxiv-2612.02456/"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "La core update de diciembre sigue pendiente.",
+      "resumen": "Google la anunció el 24 de noviembre para algún momento de diciembre, sin fecha. Según Search Engine Journal, se enfoca en preguntas largas y complejas y en resultados personalizados. Que empiece en los próximos días es especulación (unconfirmed).",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-december-2026-core-update/598760/"
+        },
+        {
+          "nombre": "Google Search Status Dashboard",
+          "url": "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Rankings inestables sin explicación oficial.",
+      "resumen": "Search Engine Roundtable registró el 11 de diciembre señales fuertes de un cambio en los rankings, después de terminado el spam update. Google no confirmó nada (unconfirmed).",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/recap-12-11-2026-42745.html"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "ChatGPT prueba precios de oferta en sus anuncios y lleva los catálogos al chat.",
+      "resumen": "Se vieron anuncios de ChatGPT con precio rebajado junto al producto y, según un correo de OpenAI del 10 de diciembre, los anunciantes ya pueden subir catálogos desde el plugin de Ads Manager dentro de ChatGPT.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Watch",
+          "url": "https://searchenginewatch.com/chatgpt-tests-sale-prices-in-sponsored-ads/"
+        },
+        {
+          "nombre": "The Keyword",
+          "url": "https://www.thekeyword.co/news/chatgpt-ads-product-feed-setup"
+        }
+      ]
+    }
+  ]
+}
