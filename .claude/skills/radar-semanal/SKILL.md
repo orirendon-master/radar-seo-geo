@@ -129,7 +129,7 @@ Chile/LATAM, y fuente + enlace + chip EN/ES.
 - METADATOS DE COMPARTIR (regla dura): el <head> de index.html conserva SIEMPRE, tal cual,
   el bloque de metadatos: meta description, favicon (favicon.svg), canonical, theme-color,
   Open Graph (og:type, og:site_name, og:title, og:description, og:url,
-  og:image = https://semradarnews.netlify.app/og-radar.png con width/height/alt, og:locale)
+  og:image = https://searchdigest-project.netlify.app/og-radar.png con width/height/alt, og:locale)
   y Twitter Card (summary_large_image con twitter:image). En el <title> solo cambia la
   fecha de la semana. Las descripciones incluyen la invitación "Nueva edición cada
   lunes — guárdalo en tus favoritos" y NO se modifican. Los archivos og-radar.png y
@@ -139,7 +139,7 @@ Chile/LATAM, y fuente + enlace + chip EN/ES.
   FOOTER (dentro de `.foot-links`) — junto con la función JS `compartir()` al final del
   body. El botón usa la Web Share API (`navigator.share`) para que el usuario elija dónde
   enviarlo (WhatsApp, correo, etc.); si no está disponible, copia
-  https://semradarnews.netlify.app/ al portapapeles y muestra "¡Enlace copiado!" 2
+  https://searchdigest-project.netlify.app/ al portapapeles y muestra "¡Enlace copiado!" 2
   segundos. Es un `<button class="share-chip">` estilo píldora (border-radius 20px) con
   las variables CSS de la paleta ya definidas (nunca colores nuevos). En cada edición
   estos botones y su script se copian tal cual.
