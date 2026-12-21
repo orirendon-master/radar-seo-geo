@@ -1,0 +1,383 @@
+{
+  "edicion": 21,
+  "fecha": "2026-12-21",
+  "semana": "15–21 dic 2026",
+  "items": [
+    {
+      "seccion": "SEÑAL DE LA SEMANA",
+      "titular": "La core update de diciembre empezó el 2 de diciembre sin aviso, terminó el 18 y Google ya anunció otra para enero",
+      "resumen": "Google había adelantado el 24 de noviembre una core update para diciembre, pero recién el 16 de diciembre su panel de estado informó que el despliegue había comenzado el 2 de diciembre. El 18 de diciembre la dio por terminada. Eso significa que la actualización contra spam del 8 y 9 de diciembre ocurrió en medio de la core update, lo que cambia la lectura que hicimos la semana pasada. El mismo 16 de diciembre Google anunció una core update para enero de 2027, todavía sin fecha, que según su aviso se enfoca en cómo evalúa el contenido, incluida la actualidad de la información, sobre todo en preguntas largas y complejas. Para una agencia, cualquier cambio de rankings desde el 2 de diciembre puede venir de la core update. Conviene comparar Search Console antes y después de esa fecha, esperar al menos una semana tras el cierre y revisar fechas y vigencia de los contenidos antes de enero.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/"
+        },
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-preannounces-january-2027-core-update-504540"
+        },
+        {
+          "nombre": "Rigolco (ES)",
+          "url": "https://rigolco.com/noticias/december-2026-core-update-terminado/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-started-its-december-core-update-14-days-before-saying-so/"
+        },
+        {
+          "nombre": "Search Engine Watch",
+          "url": "https://searchenginewatch.com/2-google-confirms-december-2026-core-update-rollout-is-complete/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google pide iniciar sesión para ver resultados más allá de la tercera página",
+      "resumen": "Desde el 16 de diciembre, quien busca en computador sin haber iniciado sesión recibe un aviso para entrar con su cuenta de Google al pasar a la página 4, es decir, desde el resultado 30 en adelante, incluso en modo incógnito. En móvil no se ha visto el cambio. Google dice que busca frenar la extracción automatizada de resultados, y herramientas de seguimiento de rankings como Keyword.com, AccuRanker y DataForSEO reconocen que sus consultas chocan con este muro.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+        },
+        {
+          "nombre": "Advanced Web Ranking",
+          "url": "https://www.advancedwebranking.com/help/google-sign-in-after-page-3-rank-tracking"
+        },
+        {
+          "nombre": "Bitdefender",
+          "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/google-search-sign-in-requirement-incognito"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google retiró su demanda contra SerpApi, la empresa que extrae y revende resultados de búsqueda",
+      "resumen": "El 17 de diciembre Google desistió de todas las acusaciones de su demanda por derechos de autor contra SerpApi, una semana después de haberla corregido. Una jueza ya la había desestimado dos veces, en julio y en noviembre. El retiro es sin perjuicio, así que Google puede volver a presentarla, y no hay un fallo sobre si la extracción de resultados es legal.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html"
+        },
+        {
+          "nombre": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/ip-law/google-drops-scraping-case-against-serpapi-despite-recent-filing"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-drops-its-serpapi-lawsuit-after-363-days-and-two-dismissals/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Martin Splitt, la voz de Google sobre rastreo y JavaScript, deja la empresa tras ocho años",
+      "resumen": "Martin Splitt anunció el 18 de diciembre que deja el equipo de relaciones con desarrolladores de Google Search, al que entró en abril de 2018. Explicó que la cultura y el liderazgo de la organización cambiaron y que ya no se siente en casa. Google no dijo quién tomará sus temas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/"
+        },
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/martin-splitt-has-left-the-google-search-team-504671"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google ya muestra anuncios dentro de AI Overviews y AI Mode en México y Brasil",
+      "resumen": "El 16 de diciembre Dan Taylor, vicepresidente de anuncios globales de Google, anunció que los anuncios llegan a AI Overviews y AI Mode para usuarios de Brasil y México. Google lo había prometido para el cuarto trimestre. Según la cobertura especializada, las campañas de búsqueda, Shopping y Performance Max ya activas son elegibles, pero la ayuda de Google Ads seguía diciendo el 17 de diciembre que el formato existe solo en inglés.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/recap-12-16-2026-42779.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-puts-ads-inside-its-ai-search-answers-in-brazil-and-mexico/"
+        },
+        {
+          "nombre": "NeoTeo (ES)",
+          "url": "https://www.neoteo.com/es/google-anuncia-que-llevara-anuncios-de-ai-mode-y-ai-overviews-a-brasil-y-mexico"
+        },
+        {
+          "nombre": "Rigolco (ES)",
+          "url": "https://rigolco.com/noticias/google-anuncios-ai-mode-ai-overviews-mexico/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Desde el 18 de enero las campañas de Shopping con estrategia de cartera podrán pujar bajo su meta de retorno",
+      "resumen": "Google avisó por correo a los anunciantes que desde el 18 de enero de 2027 las campañas de Shopping que usan una estrategia de puja de cartera heredarán la opción Smart Bidding Exploration de esa cartera, que hasta ahora solo aplicaba a búsqueda. Con una meta de retorno de 200% y una tolerancia de 10%, la campaña pujará como si la meta fuera 180%.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-shopping-portfolios-inherit-lower-roas-targets-from-january-18/"
+        },
+        {
+          "nombre": "Relevant Audience",
+          "url": "https://www.relevantaudience.com/google-ads-en/google-smart-bidding-exploration-shopping-portfolios-2027/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google Ads regala créditos para la primera campaña Demand Gen, pero no a cuentas manejadas por agencias",
+      "resumen": "Search Engine Land informó el 16 de diciembre que Google ofrece créditos publicitarios a quien lance su primera campaña Demand Gen, con una opción que arma el borrador a partir de los recursos de una campaña Performance Max existente. Según la ayuda de Google, los créditos vencen a los 60 días y la cuenta debe estar administrada directamente por el anunciante, no por una agencia, y tener al menos 90 días de actividad.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-ads-offers-credits-to-advertisers-launching-their-first-demand-gen-campaign-504486"
+        },
+        {
+          "nombre": "Google Ads Help",
+          "url": "https://support.google.com/google-ads/answer/19046069?hl=en-GB"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Microsoft Advertising deja de aceptar anuncios de apuestas en línea en Argentina",
+      "resumen": "Microsoft actualizó su política de juegos y apuestas y ya no permite anuncios de apuestas en línea en Argentina, según el especialista Adriaan Dekker. El cambio llega después de que el Senado argentino aprobara el 26 de noviembre una ley que prohíbe toda publicidad y patrocinio de apuestas en línea. La fecha exacta de aplicación no está confirmada.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Adriaan Dekker",
+          "url": "https://adriaan-dekker.nl/microsoft-ads-no-longer-allows-any-online-gambling-ads-in-argentina/"
+        },
+        {
+          "nombre": "Next.io",
+          "url": "https://next.io/news/regulation/argentina-approves-sweeping-gambling-ad-ban/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "AI Mode usa desde el 18 de diciembre el nuevo modelo Gemini Helium, por ahora solo para suscriptores pagos",
+      "resumen": "Google lanzó el 18 de diciembre Gemini Helium, un modelo más rápido y barato que reemplaza a Gemini Hydrogen, que tenía apenas un mes. Llega a la app de Gemini, a la API y a AI Mode en Google Search para suscriptores de Google AI Pro y Ultra. Los demás usuarios de AI Mode siguen con modelos anteriores, y que se extienda a todos es solo una proyección de la prensa.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html"
+        },
+        {
+          "nombre": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "nombre": "9to5Google",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "OpenAI lanza ChatGPT for Marketing, que crea campañas y a la vez vende espacio en ChatGPT Ads",
+      "resumen": "El 18 de diciembre OpenAI lanzó ChatGPT for Marketing, un plugin que usa las guías de marca, la investigación de clientes y las campañas pasadas para planificar, crear y medir campañas, conectado con herramientas como Canva, Figma, HubSpot y Supermetrics. La misma página promueve ChatGPT Ads. Las fuentes no coinciden en cuántos socios hay ni en qué planes está disponible.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "OpenAI",
+          "url": "https://openai.com/index/market-beyond-your-means/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/openai-wants-to-write-the-campaign-and-sell-the-ad-slot-too/"
+        },
+        {
+          "nombre": "Supermetrics",
+          "url": "https://supermetrics.com/blog/supermetrics-chatgpt-for-marketing"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Los colegios podrán usar Google sin AI Overviews ni AI Mode, tras un acuerdo con la FTC",
+      "resumen": "Google aceptó el 16 de diciembre, como parte de un acuerdo de unos US$1.000 millones con la Comisión Federal de Comercio de Estados Unidos, que las escuelas de todo el mundo puedan elegir una versión de Search sin AI Overviews, AI Mode ni Lens. Los padres podrán hacer lo mismo en las cuentas de sus hijos. Google había dicho antes que las escuelas debían aceptar la IA para seguir usando el buscador. El cambio llegará en los próximos meses.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/education/google-says-it-will-allow-schools-using-its-search-tool-to-opt-out-of-ai-in-an-ftc-settlement"
+        },
+        {
+          "nombre": "NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970"
+        },
+        {
+          "nombre": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261217/google-to-let-schools-opt-out-of-ai-search-under-ftc-settlement"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Al repetir la misma pregunta, AI Overviews cita casi siempre las mismas páginas y Gemini cambia la mayoría",
+      "resumen": "La cuarta ronda de un estudio preregistrado de citas, publicada en diciembre de 2026, repitió 150 preguntas en distintos motores. AI Overviews volvió a citar 90% de las mismas páginas, ChatGPT 57,6% y Gemini apenas 38,2%. Es un estudio pequeño y sin revisión por pares.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "ResearchGate",
+          "url": "https://www.researchgate.net/publication/419259106_Cross-Engine_Citation_Study_Round_Four_Do_ChatGPT_Gemini_and_Google_AI_Overviews_Cite_the_Same_Sources"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "El resumen anual de TikTok se abre desde el buscador entre el 22 de diciembre y el 6 de enero",
+      "resumen": "El 17 de diciembre TikTok anunció un paquete de funciones de fin de año: AutoCut, que arma videos con fotos del carrete, fondos de perfil y el resumen personal «2026 Recap». Este último estará disponible en todo el mundo del 22 de diciembre al 6 de enero y se puede abrir desde la cámara, el feed Para ti y el buscador.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Social Media Today",
+          "url": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/"
+        },
+        {
+          "nombre": "Kompozy",
+          "url": "https://kompozy.io/news/tiktok-holiday-personalization-features"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "TikTok suma Historias para mejores amigos e Historias destacadas fijas en el perfil",
+      "resumen": "En el mismo anuncio, TikTok agregó una lista de mejores amigos para compartir Historias solo con algunas personas, que se despliega en todo el mundo durante la semana, y la opción de guardar Historias destacadas en el perfil, dos funciones que Instagram tiene hace años.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/tiktok-gives-stories-a-close-friends-list-eight-years-after-instagram/"
+        },
+        {
+          "nombre": "CopyMe",
+          "url": "https://copyme.cc/blog/tiktok-story-highlights-close-friends-stories"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "TikTok estaría probando Promi, un asistente de IA que guía la compra de promociones pagadas (unconfirmed)",
+      "resumen": "Capturas de un investigador muestran a Promi dentro de la sección Promote de TikTok: responde dudas sobre objetivos, presupuesto y resultados, explica el gasto, sugiere paquetes de promoción y ayuda con anuncios rechazados o videos sin vistas. TikTok no lo ha anunciado oficialmente.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Shopifreaks",
+          "url": "https://www.shopifreaks.com/tiktok-adds-promi-an-ai-agent-inside-its-promote-tool-that-helps-creators-and-advertisers-set-up-fund-and-fix-paid-boosts/"
+        },
+        {
+          "nombre": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/social-media/articles/tiktok-rolls-ai-campaign-assistant-163146212.html"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Los rastreadores de los buscadores con IA tardan semanas más que Googlebot en volver a leer una página",
+      "resumen": "En «Refetch times of AI crawlers: a paired comparison with Googlebot», publicado en arXiv el 1 de diciembre, Jens E. d’Hondt y Joe Walsh comparan diez rastreadores en sitios de clientes de Prerender. El rastreador de búsqueda de OpenAI tarda 3 veces lo que Googlebot en volver a una página y ClaudeBot 2,2 veces, mientras que GPTBot no volvió a la mitad de las páginas nuevas en 90 días.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.02670 · d’Hondt y Walsh",
+          "url": "https://arxiv.org/pdf/2612.02670"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "La mitad de lo que mide un puntaje de visibilidad en IA es la propia marca, no el día ni el azar",
+      "resumen": "En «What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO», Pratyush Kumar y Nisha Kumari descomponen 60.480 chequeos de marcas en Claude. Cerca de 51,4% de la variación viene de la marca y 29,6% de cómo encaja con cada pregunta, mientras que el día de la medición explica solo 3%. Los autores trabajan en una empresa de medición de visibilidad.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.20318 · Kumar y Kumari",
+          "url": "https://arxiv.org/abs/2612.20318v1"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Dos métricas de visibilidad en IA rara vez se pueden comparar, advierte un paper sobre medición",
+      "resumen": "En «Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure», enviado a arXiv el 26 de noviembre, Soroush Mehri, Mehrdad Mehrbod, Mojtaba Ebadi y Maziar Gomrokchi, de Elementera AI, sostienen que cada cifra de visibilidad es un promedio de probabilidades y que dos cifras casi nunca son comparables si cambian las preguntas, las repeticiones o la forma de capturar las respuestas.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2611.36697 · Mehri, Mehrbod, Ebadi y Gomrokchi",
+          "url": "https://arxiv.org/abs/2611.36697"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Una sola página publicada sobre un tema sin información logró colarse en 31% de las respuestas de ChatGPT, Gemini y Perplexity",
+      "resumen": "En «Data-Void Exploits in Web-Searching LLMs», Michele Guerra, Wuyeh Jobe, Sanjana Nambiar, Christina Pöpper y Azza Abouzied publicaron una página por cada tema con poca información confiable y probaron si ChatGPT, Gemini y Sonar Pro la usaban. En conjunto, 31% de los intentos tuvo éxito, casi siempre como cita.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2610.30365 · Guerra, Jobe, Nambiar, Pöpper y Abouzied",
+          "url": "https://arxiv.org/abs/2610.30365"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Google convierte en política propia sus reglas de Commerce Audiences.",
+      "resumen": "Desde el 18 de enero de 2027 las exigencias para usar audiencias de retailers en Google Ads y DV360 pasan a ser una política independiente. Según Search Engine Land, sobre todo formaliza reglas existentes.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-to-introduce-standalone-commerce-audiences-advertising-policy-504698"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/googles-retailer-audiences-come-with-a-leash-from-january-18"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "ChatGPT Ads retiraría Max Bid y Max CPC.",
+      "resumen": "Según un correo a anunciantes del 10 de diciembre citado por un solo medio, esas opciones de puja se retiran la semana del 4 de enero de 2027, junto con nuevos formatos para preguntar a la marca (unconfirmed).",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Coozmoo",
+          "url": "https://resources.coozmoo.com/blogs/ppc/chatgpt-ads-business-agent-updates-december-2026"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Shopping sigue fuera de Italia y Europa espera un rediseño.",
+      "resumen": "Google retiró los anuncios de Shopping en Italia el 16 de diciembre sin fecha de regreso. Un rediseño de Shopping en el Espacio Económico Europeo para enero de 2027 aparece solo en relatos de terceros (unconfirmed).",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-to-temporarily-remove-shopping-ads-in-italy-503673"
+        },
+        {
+          "nombre": "TechWyse",
+          "url": "https://www.techwyse.com/news/platform-updates/google-shopping-ads-italy-suspension-europe-carousel"
+        }
+      ]
+    }
+  ]
+}
