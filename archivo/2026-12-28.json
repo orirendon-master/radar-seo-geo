@@ -1,0 +1,399 @@
+{
+  "edicion": 22,
+  "fecha": "2026-12-28",
+  "semana": "22–28 dic 2026",
+  "items": [
+    {
+      "seccion": "SEÑAL DE LA SEMANA",
+      "titular": "OpenAI explica en una página de ayuda cómo ChatGPT ordena las webs: relevancia, actualidad e intención",
+      "resumen": "Entre el 23 y el 24 de diciembre se conoció una página de ayuda de OpenAI que nombra tres factores que influyen en qué webs muestra la búsqueda de ChatGPT y en qué lugar. Son la relevancia (qué tan cerca está la página del tema), la actualidad (pesa más en asuntos como resultados electorales o atrasos de trenes) y la intención (si la página ayuda a lograr lo que la persona busca). La página también cuenta que la ubicación y la memoria de ChatGPT, si está activada, pueden cambiar las búsquedas que hace, y que otros buscadores externos pueden influir en el orden de los enlaces del panel de fuentes. No dice cuánto pesa cada factor y la autoridad del sitio no aparece en la lista, según observó PPC Land. Para una agencia, esto respalda trabajo conocido: responder bien una necesidad concreta, mantener los datos al día y permitir el acceso del rastreador OAI-SearchBot. También advierte que dos personas pueden ver resultados distintos, así que conviene medir con la memoria desactivada.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "OpenAI",
+          "url": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/openai-names-three-chatgpt-search-ranking-factors-authority-isnt-listed/"
+        },
+        {
+          "nombre": "Rigolco (ES)",
+          "url": "https://rigolco.com/noticias/como-decide-chatgpt-que-webs-muestra-primero"
+        },
+        {
+          "nombre": "SE Ranking",
+          "url": "https://seranking.com/blog/ai-traffic-research-study/"
+        },
+        {
+          "nombre": "Rigolco (ES)",
+          "url": "https://rigolco.com/noticias/visitas-desde-chatgpt-asistentes-ia-1-18-por-ciento/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google retirará el servidor no oficial que permitía a los asistentes de IA consultar Search Console",
+      "resumen": "Esta semana se descubrió un servidor de Google, nunca anunciado, que deja a un asistente de IA leer los datos de rendimiento de Search Console, incluidos los de AI Overviews y AI Mode. John Mueller, de Google, aclaró que no es oficial y el 24 de diciembre confirmó que lo van a retirar, sin dar fecha.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Dueños de sitios reportan caídas fuertes tras las actualizaciones de diciembre, sobre todo donde se publica mucho y con poca autoridad",
+      "resumen": "Search Engine Roundtable reunió casos de sitios que perdieron gran parte de su tráfico tras la core update y la actualización contra spam de diciembre. Varios publicaban contenido en grandes cantidades o listas de «los mejores» hechas para atraer visitas. Son testimonios en redes, no una medición, y Google no ha confirmado qué tipo de sitio fue afectado.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html"
+        },
+        {
+          "nombre": "SEO Vendor",
+          "url": "https://seovendor.co/sites-hit-by-the-december-2026-core-update/"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Publicar contenido no basta para que un sitio nuevo aparezca en un rubro competitivo, dice John Mueller",
+      "resumen": "John Mueller, de Google, respondió en Bluesky que un sitio nuevo en un rubro con mucha competencia no puede apoyarse solo en el marketing de contenidos. Según él, el sitio tiene que destacar con el tiempo y tener un valor que dure más que la campaña de contenidos.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-on-content-marketing-in-competitive-niches-42822.html"
+        }
+      ]
+    },
+    {
+      "seccion": "ORGANIC",
+      "titular": "Google responde a los medios que pierden visitas desde Discover: «Tenemos que adaptarnos»",
+      "resumen": "En un encuentro con medios en Ámsterdam le preguntaron a Vikram Dhillon, responsable de confianza y seguridad de Discover, por el tráfico perdido desde que el feed muestra tarjetas hechas con IA. Contestó que el producto cambia y que hay que seguirle el ritmo, sin dar recomendaciones ni datos. La cita viene de un asistente, el consultor Nicola Agius, y se difundió desde mediados de diciembre.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-discover-traffic-losses-adapt-504605"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html"
+        },
+        {
+          "nombre": "Abondance",
+          "url": "https://www.abondance.com/20261218-3174916-discover-baisse-adaptation-formats-ia.html"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google Ads reemplaza las campañas inteligentes por Performance Max para quienes crean una campaña nueva",
+      "resumen": "La ayuda de Google Ads en inglés dice desde el 23 de diciembre que las campañas inteligentes, el formato más simple para negocios pequeños, pasaron a ser Performance Max. Las campañas que ya existen se pueden seguir administrando. Google no informó una fecha de cierre ni dijo que las vaya a convertir de forma automática.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/"
+        },
+        {
+          "nombre": "Adriaan Dekker",
+          "url": "https://adriaan-dekker.nl/new-smart-campaigns-in-google-ads-are-now-performance-max/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Google prueba que su IA presente y describa a cada anunciante dentro de los AI Overviews",
+      "resumen": "Search Engine Land informó el 24 de diciembre de un bloque patrocinado que abre con un título y una introducción escritos por IA, sigue con una descripción de cada anunciante y deja los anuncios debajo. Es una prueba vista en los resultados. Google no la ha anunciado ni ha dicho a cuánta gente le aparece.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Land",
+          "url": "https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993"
+        },
+        {
+          "nombre": "The Keyword",
+          "url": "https://www.thekeyword.co/news/google-ai-overviews-ad-summaries"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "La herramienta de Google Ads que traduce campañas con IA pasa de 10 a 32 opciones de idioma",
+      "resumen": "Google amplió la herramienta que copia una campaña de búsqueda y la traduce con IA, y la rebautizó como «herramienta de traducción». El español de Latinoamérica ya estaba entre las 10 opciones iniciales. La campaña de origen todavía tiene que estar en inglés de Estados Unidos.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ads-expands-ai-campaign-translation-42840.html"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/googles-ad-translator-learns-22-new-languages-it-still-only-reads-english/"
+        }
+      ]
+    },
+    {
+      "seccion": "PAID",
+      "titular": "Los textos destacados, el nombre del sitio o el dominio ahora pueden aparecer como titular de un anuncio de búsqueda",
+      "resumen": "La ayuda de Google Ads indica que, si su IA prevé mejor rendimiento, uno de esos elementos puede ocupar el lugar de un titular en los anuncios de búsqueda adaptables. La prensa especializada detectó el cambio en los días previos a Navidad. Para evitarlo hay que fijar titulares propios en las tres posiciones o quitar los textos destacados.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html"
+        },
+        {
+          "nombre": "PPC News Feed",
+          "url": "https://ppcnewsfeed.com/ppc-news/2026-12/callouts-site-names-and-domain-urls-can-now-serve-as-headlines/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/the-line-under-a-google-ad-can-now-be-promoted-to-headline/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Google admite que su IA «no es muy buena» con ciertas preguntas abiertas y corrige los AI Overviews",
+      "resumen": "Capturas compartidas en X mostraron que AI Overviews respondía «no» o «sí» a preguntas casi iguales sobre qué grupos construyeron Estados Unidos. Google contestó entre el 20 y el 21 de diciembre que las respuestas pueden reflejar el sesgo de lo publicado en la web y que está desplegando una actualización para esas búsquedas. No explicó qué cambia ni si alcanza a otros temas.",
+      "idioma": "ES",
+      "fuentes": [
+        {
+          "nombre": "Rigolco (ES)",
+          "url": "https://rigolco.com/noticias/ai-overviews-preguntas-casi-iguales-respuestas-opuestas-google/"
+        },
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-says-some-ai-overviews-can-reflect-the-webs-slant/602547/"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-says-ai-isnt-great-at-these-questions-it-answers-them-anyway/"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Los AI Overviews casi dejaron de enlazar listas de «los mejores» donde la empresa se recomienda a sí misma",
+      "resumen": "Lily Ray comparó 64 búsquedas de software para empresas en Estados Unidos. Las listas de autopromoción pasaron de 37% de las páginas enlazadas en junio a 2% en diciembre, mientras que las páginas de producto y de inicio de los proveedores subieron de 12% a 45%. Rajan Patel, vicepresidente de ingeniería de Google Search, respondió el 16 de diciembre que hubo muchos cambios en el año, sin detallarlos.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-ai-overviews-linked-product-pages-ahead-of-lists-in-64-searches/601815/"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html"
+        }
+      ]
+    },
+    {
+      "seccion": "GEO",
+      "titular": "Medios conocidos venden «visibilidad en IA» y especialistas esperan que Google lo trate como spam (unconfirmed)",
+      "resumen": "The Atlantic y otros medios ofrecen contenido pagado para que una marca aparezca en las respuestas de la IA, según un reporte de Adweek. Barry Schwartz escribió el 23 de diciembre que Google probablemente actualice su política contra el abuso de reputación de un sitio, y Lily Ray anticipa sanciones manuales. Es una predicción, porque Google no ha anunciado nada.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html"
+        },
+        {
+          "nombre": "Digital Applied",
+          "url": "https://www.digitalapplied.com/blog/publishers-selling-ai-visibility-sponsored-content"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Reddit pierde visibilidad en Google en diciembre, mientras YouTube y Yelp suben",
+      "resumen": "Datos de SISTRIX para Estados Unidos que Lily Ray compartió el 21 de diciembre muestran que la visibilidad de Reddit en Google bajó cerca de 20% desde el 1 de diciembre y cerca de 30% desde antes de la core update de noviembre. En el mismo lapso YouTube subió 20% y Yelp 55%. El índice mide presencia en resultados, no visitas reales.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/"
+        },
+        {
+          "nombre": "Lily Ray en X",
+          "url": "https://x.com/lilyraynyc/status/2135082368025121220"
+        },
+        {
+          "nombre": "WERSM",
+          "url": "https://wersm.com/reddit-slips-yelp-youtube-google-search-visibility/"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "Europa multa a TikTok con 1.910 millones de euros por su diseño adictivo y le exige cambios",
+      "resumen": "La Comisión Europea anunció el 17 de diciembre la multa más alta hasta ahora bajo su Ley de Servicios Digitales. Cuestiona el desplazamiento infinito, la reproducción automática y las recomendaciones personalizadas, sobre todo por su efecto en menores. TikTok tiene hasta fines de mayo de 2027 para presentar un plan de cambios y dijo que apelará.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Comisión Europea",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+        },
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/eu-fines-tiktok-eur1-91bn-over-an-app-that-functions-like-a-slot-machine/"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "YouTube permite crear efectos para Shorts escribiendo lo que quieres",
+      "resumen": "La función «Make with AI», presentada alrededor del 17 de diciembre dentro de Effect Maker, arma efectos como filtros de color, stickers o maquillaje a partir de una descripción en texto, y se ajustan conversando. Todavía no admite efectos de video hechos con IA.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Ayuda de YouTube",
+          "url": "https://support.google.com/youtube/answer/19013941?hl=en"
+        },
+        {
+          "nombre": "Social Samosa",
+          "url": "https://www.socialsamosa.com/news-2/youtube-prompt-based-ai-tool-creating-shorts-effects-12932158"
+        }
+      ]
+    },
+    {
+      "seccion": "SOCIAL",
+      "titular": "LinkedIn quita correo, empresa y cargo del archivo de contactos que se puede descargar",
+      "resumen": "El cambio estaba fijado para el 20 de diciembre, según varios medios especializados. El archivo conserva el nombre, el enlace al perfil y la fecha de conexión. La empresa y el cargo se siguen viendo en cada perfil, uno por uno.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Windows Report",
+          "url": "https://windowsreport.com/linkedin-will-remove-emails-companies-and-job-titles-from-connection-exports-on-december-20/"
+        },
+        {
+          "nombre": "Salesdorado",
+          "url": "https://salesdorado.com/en/news/linkedin-connections-export-december-20/"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Los modelos de IA citan más las fuentes cuyo texto pueden leer completo que las que solo ven en una lista de resultados",
+      "resumen": "En «Large language models cite what they can find and read», de diciembre de 2026, Andres Algaba, Ines Costa Carrapico, Bert Verbruggen, Brecht Verbeken y Vincent Ginis siguieron 80 informes escritos por GPT-5.5 y Claude sobre 20 encargos de la Comisión Europea. Los dos modelos rara vez encontraron o citaron las mismas fuentes. Los autores aclaran que la relación no prueba causa.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.08965 · Algaba, Costa Carrapico, Verbruggen, Verbeken y Ginis",
+          "url": "https://arxiv.org/pdf/2612.08965"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Dos preguntas con palabras parecidas pueden dar respuestas muy distintas sobre una marca",
+      "resumen": "En «Query Trees: A Measurement Theory for Auditing Brands in Generative Answers», enviado a arXiv el 14 de diciembre, Junwei Yu, Ruochen Xu, Zhichen Han y Mufeng Yang analizan 11.376 respuestas de tres motores a 378 frases en japonés sobre autos usados y hoteles. El parecido entre las frases no predice el parecido entre las respuestas. Proponen agrupar las preguntas según lo que la IA contesta.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.22548 · Yu, Xu, Han y Yang",
+          "url": "https://arxiv.org/abs/2612.22548v1"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Preguntar lo mismo dos veces a una IA rara vez da la misma marca en primer lugar",
+      "resumen": "En «Is There a “17” for Brands? Category-Specific Brand Associations in Real Consumer AI Prompts», publicado en arXiv el 7 de diciembre, Benjamin Tannenbaum midió si la IA tiene marcas favoritas por categoría. Con la misma pregunta y el mismo modelo, la primera marca coincidió en 20,8% de las comparaciones, y al cambiar de modelo bajó a 9,6%. Es un estudio de un solo autor, sin revisión por pares.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2612.11509 · Tannenbaum",
+          "url": "https://arxiv.org/abs/2612.11509"
+        }
+      ]
+    },
+    {
+      "seccion": "CIENCIA",
+      "titular": "Los buscadores con IA favorecen a las marcas que ya son populares",
+      "resumen": "En «The Popular Get More Popular: Auditing Brand Bias in Generative Search», de noviembre de 2026, Giorgio Monaco, Jacopo Lenti y Francesco Pierri, del Politécnico de Milán, encontraron que las marcas más populares son citadas entre 1,4 y 2,8 veces más que el promedio, en una muestra de 1.176 marcas. En las citas el efecto se cumplió en 8 de 12 combinaciones de motor y sector.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "arXiv 2611.07614 · Monaco, Lenti y Pierri",
+          "url": "https://arxiv.org/pdf/2611.07614"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Google planearía anuncios que conversan dentro de su búsqueda con IA (unconfirmed).",
+      "resumen": "Según un documento interno citado por The Wall Street Journal, el formato «Intentional Discovery» sumaría a AI Overviews y AI Mode una sección patrocinada donde Gemini explica por qué un producto le sirve a la persona. Google no lo ha anunciado y no se conocen países ni fecha.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
+        },
+        {
+          "nombre": "Rigolco (ES)",
+          "url": "https://rigolco.com/noticias/google-planea-anuncios-que-conversan-ai-overviews-modo-ia-wsj/"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Google prohibirá los agentes de IA no autorizados en DV360 y otras plataformas, pero no en Google Ads.",
+      "resumen": "Desde enero de 2027, sin día informado, ningún agente, navegador automático o script podrá operar las pantallas de DV360, Search Ads 360, Campaign Manager 360 o Ad Manager sin permiso. Las API oficiales siguen permitidas y Google Ads queda fuera de este cambio, aunque tiene sus propias restricciones.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "PPC Land",
+          "url": "https://ppc.land/google-to-ai-agents-hands-off-dv360-use-the-service-entrance/"
+        },
+        {
+          "nombre": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ads-ai-agents-block-42835.html"
+        }
+      ]
+    },
+    {
+      "seccion": "EN EL RADAR",
+      "titular": "Los anuncios de ChatGPT dejan de crecer en Estados Unidos.",
+      "resumen": "Similarweb contó 181.040 anunciantes hasta el 30 de noviembre, frente a 602 en el lanzamiento, pero los activos por semana en Estados Unidos casi no cambian desde septiembre. La proporción de clics en ese país era de 0,51% a fines de noviembre, cerca de 60% menos que en julio.",
+      "idioma": "EN",
+      "fuentes": [
+        {
+          "nombre": "WERSM",
+          "url": "https://wersm.com/chatgpt-ads-advertisers-us-growth-stalls/"
+        },
+        {
+          "nombre": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-chatgpt-advertisers-rose-300x-to-181k-similarweb-data-show/"
+        }
+      ]
+    }
+  ]
+}
